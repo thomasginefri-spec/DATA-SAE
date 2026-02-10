@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoCompare - Comparaison & Analyse Technique Automobile</title>
+    <!-- Added SVG favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23f97316'%3E%3Cpath d='M18.92 6.01C18.72 5.42 18.16 5 17.5 5h-11c-.66 0-1.21.42-1.42 1.01L3 12v8c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-1h12v1c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-8l-2.08-5.99zM6.5 16c-.83 0-1.5-.67-1.5-1.5S5.67 13 6.5 13s1.5.67 1.5 1.5S7.33 16 6.5 16zm11 0c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zM5 11l1.5-4.5h11L19 11H5z'/%3E%3C/svg%3E">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Added Chart.js CDN for data visualization -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
+</head>
+<body class="bg-zinc-950 text-white font-sans antialiased">
+    <!-- Navigation -->
+    <nav class="fixed w-full top-0 z-50 bg-zinc-950/80 backdrop-blur-md border-b border-zinc-800">
+        <div class="max-w-7xl mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center gap-2">
+                    <svg class="w-8 h-8 text-orange-500" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M18.92 6.01C18.72 5.42 18.16 5 17.5 5h-11c-.66 0-1.21.42-1.42 1.01L3 12v8c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-1h12v1c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-8l-2.08-5.99zM6.5 16c-.83 0-1.5-.67-1.5-1.5S5.67 13 6.5 13s1.5.67 1.5 1.5S7.33 16 6.5 16zm11 0c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zM5 11l1.5-4.5h11L19 11H5z"/>
+                    </svg>
+                    <span class="text-xl font-bold">AutoCompare</span>
+                </div>
+                <div class="hidden md:flex items-center gap-8">
+                    <a href="#comparaison" class="text-zinc-400 hover:text-white transition">Comparaison</a>
+                    <a href="#analyse" class="text-zinc-400 hover:text-white transition">Analyse Technique</a>
+                    <a href="#vehicules" class="text-zinc-400 hover:text-white transition">Véhicules</a>
+                    <a href="#analytics" class="text-zinc-400 hover:text-white transition">Analyse de données</a>
+                    <a href="#contact" class="px-5 py-2 bg-orange-500 hover:bg-orange-600 rounded-full transition font-medium">Contact</a>
+                </div>
+                <button class="md:hidden text-white">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </nav>
+    
+
+    <!-- Hero Section -->
+    <section class="pt-32 pb-20 px-6 relative overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img src="bugatti.jpg" alt="" class="w-full h-full object-cover opacity-15">
+            <div class="absolute inset-0 bg-gradient-to-b from-zinc-950 via-zinc-950/80 to-zinc-950"></div>
+        </div>
+        <div class="max-w-7xl mx-auto relative z-10">
+            <div class="text-center max-w-4xl mx-auto mb-12">
+                <h1 class="text-5xl md:text-7xl font-bold mb-6 leading-tight">
+                    COMPAREZ. ANALYSEZ. <span class="text-orange-500">CHOISISSEZ.</span>
+                </h1>
+                <p class="text-xl text-zinc-400 mb-8 leading-relaxed">
+                    Trouvez le véhicule parfait grâce à notre outil de comparaison technique avancé et nos analyses détaillées.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <!-- Ajout des liens de navigation vers les sections correspondantes -->
+                    <button onclick="document.getElementById('comparaison').scrollIntoView({behavior: 'smooth'})" class="px-8 py-4 bg-orange-500 hover:bg-orange-600 rounded-full font-semibold transition text-lg">
+                        Comparer maintenant
+                    </button>
+                    <button onclick="document.getElementById('analytics').scrollIntoView({behavior: 'smooth'})" class="px-8 py-4 bg-zinc-800 hover:bg-zinc-700 rounded-full font-semibold transition text-lg">
+                        Voir les analyses
+                    </button>
+                </div>
+            </div>
+
+            <!-- Stats -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 mt-16">
+                <div class="text-center p-6 bg-zinc-900/50 rounded-2xl border border-zinc-800">
+                    <div class="text-3xl font-bold text-orange-500 mb-2">500+</div>
+                    <div class="text-zinc-400">Véhicules</div>
+                </div>
+                <div class="text-center p-6 bg-zinc-900/50 rounded-2xl border border-zinc-800">
+                    <div class="text-3xl font-bold text-orange-500 mb-2">50+</div>
+                    <div class="text-zinc-400">Marques</div>
+                </div>
+                <div class="text-center p-6 bg-zinc-900/50 rounded-2xl border border-zinc-800">
+                    <div class="text-3xl font-bold text-orange-500 mb-2">100k+</div>
+                    <div class="text-zinc-400">Comparaisons</div>
+                </div>
+                <div class="text-center p-6 bg-zinc-900/50 rounded-2xl border border-zinc-800">
+                    <div class="text-3xl font-bold text-orange-500 mb-2">24/7</div>
+                    <div class="text-zinc-400">Disponible</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Comparison Tool -->
+    <section id="comparaison" class="py-20 px-6 bg-zinc-900/30">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-12">
+                <span class="text-orange-500 font-semibold uppercase tracking-wider text-sm">Outil de comparaison</span>
+                <h2 class="text-4xl md:text-5xl font-bold mt-4 mb-4">Comparez jusqu'à 3 véhicules</h2>
+                <p class="text-zinc-400 text-lg">Sélectionnez vos véhicules et découvrez leurs différences techniques</p>
+            </div>
+
+            <!-- Enhanced filters with brand filter and improved UI -->
+            <div class="mb-8 space-y-4">
+                <div class="flex flex-col md:flex-row gap-4">
+                    <input 
+                        type="text" 
+                        id="searchInput" 
+                        placeholder="Rechercher par marque ou modèle..." 
+                        class="flex-1 px-6 py-3 bg-zinc-900 border border-zinc-800 rounded-xl text-white placeholder-zinc-500 focus:outline-none focus:border-orange-500 transition"
+                    >
+                    <select 
+                        id="brandFilter" 
+                        class="px-6 py-3 bg-zinc-900 border border-zinc-800 rounded-xl text-white focus:outline-none focus:border-orange-500 transition"
+                    >
+                        <option value="">Toutes les marques</option>
+                    </select>
+                    <select 
+                        id="modelFilter" 
+                        class="px-6 py-3 bg-zinc-900 border border-zinc-800 rounded-xl text-white focus:outline-none focus:border-orange-500 transition"
+                    >
+                        <option value="">Tous les modèles</option>
+                    </select>
+                    <select 
+                        id="sortBy" 
+                        class="px-6 py-3 bg-zinc-900 border border-zinc-800 rounded-xl text-white focus:outline-none focus:border-orange-500 transition"
+                    >
+                        <option value="price-asc">Prix croissant</option>
+                        <option value="price-desc">Prix décroissant</option>
+                        <option value="power">Puissance max</option>
+                        <option value="speed">Vitesse max</option>
+                    </select>
+                </div>
+                <!-- Added results counter -->
+                <div class="flex justify-between items-center text-sm">
+                    <span id="resultsCount" class="text-zinc-400"></span>
+                    <button id="clearFilters" class="text-orange-500 hover:text-orange-400 transition">Réinitialiser les filtres</button>
+                </div>
+            </div>
+
+            <!-- Pagination controls added -->
+            <div class="mb-6 flex justify-center gap-2" id="paginationTop">
+                <!-- Pagination buttons will be inserted here -->
+            </div>
+
+            <!-- Car grid will be populated dynamically from JSON -->
+            <div id="carGrid" class="grid md:grid-cols-3 gap-6 mb-8">
+                <!-- Cars will be loaded dynamically -->
+            </div>
+
+            <!-- Bottom pagination controls -->
+            <div class="mb-8 flex justify-center gap-2" id="paginationBottom">
+                <!-- Pagination buttons will be inserted here -->
+            </div>
+
+            <button id="compareButton" class="w-full py-4 bg-orange-500 hover:bg-orange-600 rounded-xl font-bold text-lg transition disabled:opacity-50 disabled:cursor-not-allowed">
+                Comparer les véhicules sélectionnés (<span id="selectedCount">0</span>/3)
+            </button>
+
+            <!-- Added comparison results modal -->
+            <div id="comparisonModal" class="hidden fixed inset-0 bg-black/80 backdrop-blur-sm z-50 overflow-y-auto">
+                <div class="min-h-screen px-4 py-8">
+                    <div class="max-w-6xl mx-auto bg-zinc-900 rounded-2xl border border-zinc-800 p-8">
+                        <div class="flex justify-between items-center mb-8">
+                            <h3 class="text-3xl font-bold">Résultats de la comparaison</h3>
+                            <button id="closeModal" class="text-zinc-400 hover:text-white transition">
+                                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                                </svg>
+                            </button>
+                        </div>
+                        <div id="comparisonContent" class="overflow-x-auto">
+                            <!-- Comparison table will be inserted here -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Added car detail modal with charts -->
+            <div id="carDetailModal" class="hidden fixed inset-0 bg-black/80 backdrop-blur-sm z-50 overflow-y-auto">
+                <div class="min-h-screen px-4 py-8">
+                    <div class="max-w-7xl mx-auto bg-zinc-900 rounded-2xl border border-zinc-800 p-8">
+                        <div class="flex justify-between items-center mb-8">
+                            <h3 class="text-3xl font-bold" id="carDetailTitle">Détails du véhicule</h3>
+                            <button id="closeCarDetailModal" class="text-zinc-400 hover:text-white transition">
+                                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                                </svg>
+                            </button>
+                        </div>
+                        <div id="carDetailContent">
+                            <!-- Car details will be inserted here -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technical Analysis Section -->
+    <section id="analyse" class="py-20 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <span class="text-orange-500 font-semibold uppercase tracking-wider text-sm">Analyse technique</span>
+                <h2 class="text-4xl md:text-5xl font-bold mt-4 mb-4">Des analyses approfondies</h2>
+                <p class="text-zinc-400 text-lg max-w-2xl mx-auto">
+                    Nos experts décortiquent chaque véhicule pour vous offrir une vision complète de leurs performances
+                </p>
+            </div>
+
+            <!-- Analysis Grid -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Analysis Card 1 -->
+                <div class="group bg-zinc-900 rounded-2xl overflow-hidden border border-zinc-800 hover:border-orange-500 transition">
+                    <div class="aspect-video bg-zinc-800 overflow-hidden">
+                        <img src="moteur.jpg" alt="Moteur" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    </div>
+                    <div class="p-6">
+                        <span class="text-orange-500 text-sm font-semibold">Performance</span>
+                        <h3 class="text-2xl font-bold mt-2 mb-3">Motorisation & Puissance</h3>
+                        <p class="text-zinc-400 mb-4">Analyse détaillée des performances moteur, couple et accélération</p>
+                        <a href="#" class="text-orange-500 font-semibold hover:text-orange-400 inline-flex items-center gap-2">
+                            Lire l'analyse
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Analysis Card 2 -->
+                <div class="group bg-zinc-900 rounded-2xl overflow-hidden border border-zinc-800 hover:border-orange-500 transition">
+                    <div class="aspect-video bg-zinc-800 overflow-hidden">
+                        <img src="batt.jpg" alt="Batterie" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    </div>
+                    <div class="p-6">
+                        <span class="text-orange-500 text-sm font-semibold">Autonomie</span>
+                        <h3 class="text-2xl font-bold mt-2 mb-3">Batterie & Recharge</h3>
+                        <p class="text-zinc-400 mb-4">Capacité, autonomie réelle et temps de recharge comparés</p>
+                        <a href="#" class="text-orange-500 font-semibold hover:text-orange-400 inline-flex items-center gap-2">
+                            Lire l'analyse
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Analysis Card 3 -->
+                <div class="group bg-zinc-900 rounded-2xl overflow-hidden border border-zinc-800 hover:border-orange-500 transition">
+                    <div class="aspect-video bg-zinc-800 overflow-hidden">
+                        <img src="chasse.jpg" alt="Châssis" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    </div>
+                    <div class="p-6">
+                        <span class="text-orange-500 text-sm font-semibold">Dynamique</span>
+                        <h3 class="text-2xl font-bold mt-2 mb-3">Châssis & Suspension</h3>
+                        <p class="text-zinc-400 mb-4">Comportement routier, tenue de route et confort de conduite</p>
+                        <a href="#" class="text-orange-500 font-semibold hover:text-orange-400 inline-flex items-center gap-2">
+                            Lire l'analyse
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Analysis Card 4 -->
+                <div class="group bg-zinc-900 rounded-2xl overflow-hidden border border-zinc-800 hover:border-orange-500 transition">
+                    <div class="aspect-video bg-zinc-800 overflow-hidden">
+                        <img src="aide.jpeg" alt="Sécurité" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    </div>
+                    <div class="p-6">
+                        <span class="text-orange-500 text-sm font-semibold">Sécurité</span>
+                        <h3 class="text-2xl font-bold mt-2 mb-3">Équipements de sécurité</h3>
+                        <p class="text-zinc-400 mb-4">Crash tests, aides à la conduite et systèmes de protection</p>
+                        <a href="#" class="text-orange-500 font-semibold hover:text-orange-400 inline-flex items-center gap-2">
+                            Lire l'analyse
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Analysis Card 5 -->
+                <div class="group bg-zinc-900 rounded-2xl overflow-hidden border border-zinc-800 hover:border-orange-500 transition">
+                    <div class="aspect-video bg-zinc-800 overflow-hidden">
+                        <img src="int.jpg" alt="Intérieur" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    </div>
+                    <div class="p-6">
+                        <span class="text-orange-500 text-sm font-semibold">Confort</span>
+                        <h3 class="text-2xl font-bold mt-2 mb-3">Habitabilité & Ergonomie</h3>
+                        <p class="text-zinc-400 mb-4">Espace intérieur, confort des sièges et qualité des finitions</p>
+                        <a href="#" class="text-orange-500 font-semibold hover:text-orange-400 inline-flex items-center gap-2">
+                            Lire l'analyse
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Analysis Card 6 -->
+                <div class="group bg-zinc-900 rounded-2xl overflow-hidden border border-zinc-800 hover:border-orange-500 transition">
+                    <div class="aspect-video bg-zinc-800 overflow-hidden">
+                        <img src="car.png" alt="Technologie" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    </div>
+                    <div class="p-6">
+                        <span class="text-orange-500 text-sm font-semibold">Innovation</span>
+                        <h3 class="text-2xl font-bold mt-2 mb-3">Technologies embarquées</h3>
+                        <p class="text-zinc-400 mb-4">Connectivité, infodivertissement et systèmes intelligents</p>
+                        <a href="#" class="text-orange-500 font-semibold hover:text-orange-400 inline-flex items-center gap-2">
+                            Lire l'analyse
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Vehicles -->
+    <section id="vehicules" class="py-20 px-6 bg-zinc-900/30">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex flex-col md:flex-row justify-between items-center mb-12">
+                <div>
+                    <span class="text-orange-500 font-semibold uppercase tracking-wider text-sm">Véhicules populaires</span>
+                    <h2 class="text-4xl md:text-5xl font-bold mt-4">Les plus performants</h2>
+                </div>
+                <button class="mt-6 md:mt-0 px-6 py-3 bg-zinc-800 hover:bg-orange-500 rounded-full font-semibold transition">
+                    Voir tous les véhicules
+                </button>
+            </div>
+
+            <!-- Featured vehicles will be populated dynamically -->
+            <div id="featuredGrid" class="grid md:grid-cols-2 gap-8">
+                <!-- Featured cars will be loaded dynamically -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Data Analytics Section with Charts -->
+    <section id="analytics" class="py-20 px-6 bg-zinc-900/30">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <span class="text-orange-500 font-semibold uppercase tracking-wider text-sm">Analyse de données</span>
+                <h2 class="text-4xl md:text-5xl font-bold mt-4 mb-4">Statistiques et Tendances</h2>
+                <p class="text-zinc-400 text-lg max-w-2xl mx-auto">
+                    Visualisez les données de notre base complète de plus de 1200 véhicules
+                </p>
+            </div>
+
+            <!-- Download All Button -->
+            <div class="flex justify-end mb-6">
+                <button onclick="downloadAllChartsAsPNG()" class="flex items-center gap-2 px-5 py-2.5 bg-orange-500 hover:bg-orange-600 text-white font-semibold rounded-xl transition">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+                    Tout exporter en PNG
+                </button>
+            </div>
+
+            <!-- Charts Grid -->
+            <div class="grid md:grid-cols-2 gap-8 mb-8">
+                <!-- Price Distribution Chart -->
+                <div class="bg-zinc-900 rounded-2xl border border-zinc-800 p-6">
+                    <div class="flex items-center justify-between mb-4">
+                        <h3 class="text-xl font-bold text-orange-500">Distribution des Prix</h3>
+                        <div class="flex gap-2">
+                            <button onclick="downloadChartAsPNG('priceChart', 'distribution-prix')" class="px-3 py-1.5 bg-zinc-700 hover:bg-orange-500 text-white text-xs font-medium rounded-lg transition" title="Telecharger PNG">PNG</button>
+                            <button onclick="downloadChartAsSVG('priceChart', 'distribution-prix')" class="px-3 py-1.5 bg-zinc-700 hover:bg-orange-500 text-white text-xs font-medium rounded-lg transition" title="Telecharger SVG">SVG</button>
+                        </div>
+                    </div>
+                    <div class="h-80">
+                        <canvas id="priceChart"></canvas>
+                    </div>
+                </div>
+
+                <!-- Power Distribution Chart -->
+                <div class="bg-zinc-900 rounded-2xl border border-zinc-800 p-6">
+                    <div class="flex items-center justify-between mb-4">
+                        <h3 class="text-xl font-bold text-orange-500">Distribution de la Puissance</h3>
+                        <div class="flex gap-2">
+                            <button onclick="downloadChartAsPNG('powerChart', 'distribution-puissance')" class="px-3 py-1.5 bg-zinc-700 hover:bg-orange-500 text-white text-xs font-medium rounded-lg transition" title="Telecharger PNG">PNG</button>
+                            <button onclick="downloadChartAsSVG('powerChart', 'distribution-puissance')" class="px-3 py-1.5 bg-zinc-700 hover:bg-orange-500 text-white text-xs font-medium rounded-lg transition" title="Telecharger SVG">SVG</button>
+                        </div>
+                    </div>
+                    <div class="h-80">
+                        <canvas id="powerChart"></canvas>
+                    </div>
+                </div>
+
+                <!-- Fuel Types Chart -->
+                <div class="bg-zinc-900 rounded-2xl border border-zinc-800 p-6">
+                    <div class="flex items-center justify-between mb-4">
+                        <h3 class="text-xl font-bold text-orange-500">Types de Carburant</h3>
+                        <div class="flex gap-2">
+                            <button onclick="downloadChartAsPNG('fuelChart', 'types-carburant')" class="px-3 py-1.5 bg-zinc-700 hover:bg-orange-500 text-white text-xs font-medium rounded-lg transition" title="Telecharger PNG">PNG</button>
+                            <button onclick="downloadChartAsSVG('fuelChart', 'types-carburant')" class="px-3 py-1.5 bg-zinc-700 hover:bg-orange-500 text-white text-xs font-medium rounded-lg transition" title="Telecharger SVG">SVG</button>
+                        </div>
+                    </div>
+                    <div class="h-80">
+                        <canvas id="fuelChart"></canvas>
+                    </div>
+                </div>
+
+                <!-- Top Brands Chart -->
+                <div class="bg-zinc-900 rounded-2xl border border-zinc-800 p-6">
+                    <div class="flex items-center justify-between mb-4">
+                        <h3 class="text-xl font-bold text-orange-500">Top 10 Marques</h3>
+                        <div class="flex gap-2">
+                            <button onclick="downloadChartAsPNG('brandChart', 'top-10-marques')" class="px-3 py-1.5 bg-zinc-700 hover:bg-orange-500 text-white text-xs font-medium rounded-lg transition" title="Telecharger PNG">PNG</button>
+                            <button onclick="downloadChartAsSVG('brandChart', 'top-10-marques')" class="px-3 py-1.5 bg-zinc-700 hover:bg-orange-500 text-white text-xs font-medium rounded-lg transition" title="Telecharger SVG">SVG</button>
+                        </div>
+                    </div>
+                    <div class="h-80">
+                        <canvas id="brandChart"></canvas>
+                    </div>
+                </div>
+
+                <!-- Speed vs Power Scatter -->
+                <div class="bg-zinc-900 rounded-2xl border border-zinc-800 p-6 md:col-span-2">
+                    <div class="flex items-center justify-between mb-4">
+                        <h3 class="text-xl font-bold text-orange-500">Vitesse Max vs Puissance</h3>
+                        <div class="flex gap-2">
+                            <button onclick="downloadChartAsPNG('scatterChart', 'vitesse-vs-puissance')" class="px-3 py-1.5 bg-zinc-700 hover:bg-orange-500 text-white text-xs font-medium rounded-lg transition" title="Telecharger PNG">PNG</button>
+                            <button onclick="downloadChartAsSVG('scatterChart', 'vitesse-vs-puissance')" class="px-3 py-1.5 bg-zinc-700 hover:bg-orange-500 text-white text-xs font-medium rounded-lg transition" title="Telecharger SVG">SVG</button>
+                        </div>
+                    </div>
+                    <div class="h-96">
+                        <canvas id="scatterChart"></canvas>
+                    </div>
+                </div>
+
+                <!-- Price vs Performance -->
+                <div class="bg-zinc-900 rounded-2xl border border-zinc-800 p-6 md:col-span-2">
+                    <div class="flex items-center justify-between mb-4">
+                        <h3 class="text-xl font-bold text-orange-500">Prix vs Performance (0-100 km/h)</h3>
+                        <div class="flex gap-2">
+                            <button onclick="downloadChartAsPNG('pricePerformanceChart', 'prix-vs-performance')" class="px-3 py-1.5 bg-zinc-700 hover:bg-orange-500 text-white text-xs font-medium rounded-lg transition" title="Telecharger PNG">PNG</button>
+                            <button onclick="downloadChartAsSVG('pricePerformanceChart', 'prix-vs-performance')" class="px-3 py-1.5 bg-zinc-700 hover:bg-orange-500 text-white text-xs font-medium rounded-lg transition" title="Telecharger SVG">SVG</button>
+                        </div>
+                    </div>
+                    <div class="h-96">
+                        <canvas id="pricePerformanceChart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 px-6">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-4xl md:text-6xl font-bold mb-6 leading-tight">
+                Prêt à trouver votre <span class="text-orange-500">véhicule idéal</span> ?
+            </h2>
+            <p class="text-xl text-zinc-400 mb-8">
+                Utilisez nos outils de comparaison et nos analyses pour faire le meilleur choix
+            </p>
+            <button class="px-10 py-5 bg-orange-500 hover:bg-orange-600 rounded-full font-bold text-lg transition">
+                Commencer la comparaison
+            </button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="border-t border-zinc-800 py-12 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <div class="flex items-center gap-2 mb-4">
+                        <svg class="w-6 h-6 text-orange-500" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M18.92 6.01C18.72 5.42 18.16 5 17.5 5h-11c-.66 0-1.21.42-1.42 1.01L3 12v8c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-1h12v1c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-8l-2.08-5.99zM6.5 16c-.83 0-1.5-.67-1.5-1.5S5.67 13 6.5 13s1.5.67 1.5 1.5S7.33 16 6.5 16zm11 0c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zM5 11l1.5-4.5h11L19 11H5z"/>
+                        </svg>
+                        <span class="font-bold text-lg">AutoCompare</span>
+                    </div>
+                    <p class="text-zinc-400 text-sm">
+                        Votre expert en comparaison et analyse technique automobile
+                    </p>
+                </div>
+                <div>
+                    <h3 class="font-semibold mb-4">Produits</h3>
+                    <ul class="space-y-2 text-zinc-400 text-sm">
+                        <li><a href="#" class="hover:text-white transition">Comparateur</a></li>
+                        <li><a href="#" class="hover:text-white transition">Analyses</a></li>
+                        <li><a href="#" class="hover:text-white transition">Base de données</a></li>
+                        <li><a href="#" class="hover:text-white transition">API</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-semibold mb-4">Ressources</h3>
+                    <ul class="space-y-2 text-zinc-400 text-sm">
+                        <li><a href="#" class="hover:text-white transition">Documentation</a></li>
+                        <li><a href="#" class="hover:text-white transition">Blog</a></li>
+                        <li><a href="#" class="hover:text-white transition">Support</a></li>
+                        <li><a href="#" class="hover:text-white transition">FAQ</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-semibold mb-4">Entreprise</h3>
+                    <ul class="space-y-2 text-zinc-400 text-sm">
+                        <li><a href="#" class="hover:text-white transition">À propos</a></li>
+                        <li><a href="#" class="hover:text-white transition">Carrières</a></li>
+                        <li><a href="#" class="hover:text-white transition">Contact</a></li>
+                        <li><a href="#" class="hover:text-white transition">Partenaires</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="pt-8 border-t border-zinc-800 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-zinc-400 text-sm">© 2025 AutoCompare. Tous droits réservés.</p>
+                <div class="flex gap-6 text-zinc-400 text-sm">
+                    <a href="#" class="hover:text-white transition">Confidentialité</a>
+                    <a href="#" class="hover:text-white transition">Conditions</a>
+                    <a href="#" class="hover:text-white transition">Cookies</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

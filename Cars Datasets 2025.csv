@@ -1,0 +1,563 @@
+Company Names,Cars Names,Engines,CC/Battery Capacity,HorsePower,Total Speed,Performance(0 - 100 )KM/H,Cars Prices,Fuel Types,Seats,Torque
+FERRARI,SF90 STRADALE,V8,3990 cc,963 hp,340 km/h,2.5 sec,"$1,100,000",plug in hyrbrid,2,800 Nm
+ROLLS ROYCE,PHANTOM,V12,6749 cc,563 hp,250 km/h,5.3 sec,"$460,000",Petrol,5,900 Nm
+Ford,KA+,1.2L Petrol,"1,200 cc",70-85 hp,165 km/h,10.5 sec,"$12,000-$15,000",Petrol,5,100 - 140 Nm
+MERCEDES,GT 63 S,V8,"3,982 cc",630 hp,250 km/h,3.2 sec,"$161,000",Petrol,4,900 Nm
+AUDI,AUDI R8 Gt,V10,"5,204 cc",602 hp,320 km/h,3.6 sec,"$253,290",Petrol,2,560 Nm
+MCLAREN,720S,V8,"3,994 cc",710 hp,341 km/h,2.9 sec,"$299,000",Petrol,2,770 Nm
+ASTON MARTIN,VANTAGE F1,V8,"3,982 cc",656 hp,314 km/h,3.6 sec,"$193,440",Petrol,2,685 Nm
+BENTLEY,Continental GT Azure,V8,"3,996 cc",550 hp,318 km/h,4.0 sec,"$311,000",Petrol,4,900 Nm
+LAMBORGHINI,VENENO ROADSTER,V12,"6,498 cc",750 hp,356 km/h,2.9 sec,"$4,500,000",Petrol,2,690 Nm
+FERRARI,F8 TRIBUTO,V8,"3,900 cc",710 hp,340 km/h,2.9 sec,"$280,000",Petrol,2,770 Nm
+FERRARI,812 GTS,V12,6496 cc,789 hp,340 km/h,2.9 sec,"$350,000",Petrol,2,718 Nm
+FERRARI,PORTOFINO,V8,"3,900 cc",592 hp,320 km/h,3.2 sec,"$210,000",Petrol,2+2,760 Nm
+FERRARI,ROMA,V8,"3,900 cc",612 hp,320 km/h,3.4 sec,"$230,000",Petrol,2+2,760 Nm
+FERRARI,MONZA SP2,V12,"6,496 cc",789 hp,340 km/h,2.9 sec,"$1,700,000",Petrol,2,719 Nm
+FERRARI,F8 SPIDER,V8,"3,900 cc",710 hp,340 km/h,2.9 sec,"$280,000",Petrol,2,770 Nm
+FERRARI,PORTOFINO M,V8,"3,900 cc",612 hp,320 km/h,3.2 sec,"$220,000",Petrol,2+2,760 Nm
+FERRARI,ROMA SPIDER,V8,"3,900 cc",612 hp,320 km/h,3.4 sec,"$240,000",Petrol,2+2,760 Nm
+TOYOTA,GR SUPRA,I4,"2,998 cc",382 hp,250 km/h,4.1 sec,"$53,900",Petrol,2,500 Nm
+TOYOTA,TOYOTA 86,BOXER-4,"1,998 cc",205 hp,226 km/h,6.4 sec,"$27,000",Petrol,2+2,205 Nm
+TOYOTA,TOYOTA GR86,BOXER-4,"2,387 cc",228 hp,226 km/h,5.6 sec,"$30,000",Petrol,4,250 Nm
+TOYOTA,TOYOTA LAND CRUISER,V8,"5,663 cc",381 hp,220 km/h,6.7 sec,"$85,000",Diesel,7,500 Nm
+TOYOTA,TOYOTA SEQUOIA,V8,"5,663 cc",381 hp,200 km/h,6.9 sec,"$50,000",Petrol,7,651 Nm
+NISSAN,GT-R,V6,"3,799 cc",600 hp,315 km/h,2.9 sec,"$113,000",Petrol,4,637 Nm
+NISSAN,370Z,V6,"3,696 cc",332 hp,250 km/h,4.7 sec,"$30,000",Petrol,2,366 Nm
+NISSAN,Z PROTO,V6,"2,998 cc",400 hp,290 km/h,4.1 sec,"$40,000",Petrol,2,475 Nm
+NISSAN,ALTIMA,I4,"2,488 cc",188 hp,225 km/h,7.3 sec,"$25,000",Petrol,5,380 Nm
+NISSAN,MAXIMA,V6,"3,498 cc",300 hp,240 km/h,5.8 sec,"$35,000",Petrol,5,354 Nm
+NISSAN,SENTRA,I4,"1,998 cc",149 hp,200 km/h,8.2 sec,"$20,000",Petrol,5,240 Nm
+NISSAN,ROGUE,I4,"2,488 cc",201 hp,200 km/h,7.5 sec,"$28,000",Petrol,5,270 Nm
+NISSAN,PATHFINDER,V6,"3,498 cc",284 hp,225 km/h,6.5 sec,"$35,000",Petrol,7,351 Nm
+NISSAN,FRONTIER,V6,"3,799 cc",310 hp,180 km/h,6.8 sec,"$30,000",Petrol,5,381 Nm
+NISSAN,TITAN,V8,"5,598 cc",400 hp,200 km/h,5.9 sec,"$40,000",Petrol,5,560 Nm
+ASTON MARTIN,VALKYRIE,V12,"6,496 cc",1160 hp,402 km/h,2.5 sec,"$3,200,000",Hybrid,2,900 Nm
+ASTON MARTIN,VALHALLA,V8,"3,996 cc",1000 hp,362 km/h,2.5 sec,"$1,100,000",Hybrid,2,1000 Nm
+ASTON MARTIN,DBS SUPERLEGGERA,V12,"5,204 cc",715 hp,340 km/h,3.4 sec,"$316,000",Petrol,2,900 Nm
+ASTON MARTIN,DB11,V12,"5,204 cc",600 hp,322 km/h,3.9 sec,"$208,000",Petrol,4,700 Nm
+ASTON MARTIN,VANTAGE,V8,"3,996 cc",503 hp,313 km/h,3.6 sec,"$142,000",Petrol,2,685 Nm
+ASTON MARTIN,DBX,V8,"3,996 cc",542 hp,291 km/h,4.5 sec,"$189,000",Petrol,5,700 Nm
+ASTON MARTIN,RAPIDE AMR,V12,"5,935 cc",580 hp,328 km/h,4.2 sec,"$240,000",Petrol,4,630 Nm
+ASTON MARTIN,VANQUISH,V12,"5,935 cc",580 hp,324 km/h,3.6 sec,"$294,000",Petrol,2,630 Nm
+ASTON MARTIN,LAGONDA TARAF,V12,"5,935 cc",540 hp,314 km/h,4.2 sec,"$1,100,000",Petrol,4,630 Nm
+ASTON MARTIN,VICTOR,V12,"5,204 cc",836 hp,320 km/h,2.8 sec,"$1,300,000",Petrol,2,821 Nm
+LAMBORGHINI,SIAN,V12,"6,498 cc",819 hp,350 km/h,2.8 sec,"$2,800,000",Hybrid,2,720 Nm
+LAMBORGHINI,AVENTADOR SVJ,V12,"6,498 cc",759 hp,350 km/h,2.8 sec,"$518,000",Petrol,2,720 Nm
+LAMBORGHINI,HURACAN PERFORMANTE,V10,"5,204 cc",640 hp,325 km/h,2.9 sec,"$274,000",Petrol,2,600 Nm
+LAMBORGHINI,HURACAN EVO,V10,"5,204 cc",640 hp,325 km/h,2.9 sec,"$261,000",Petrol,2,600 Nm
+LAMBORGHINI,AVENTADOR SV,V12,"6,498 cc",740 hp,350 km/h,2.8 sec,"$493,000",Petrol,2,690 Nm
+LAMBORGHINI,URUS,V8,"3,996 cc",641 hp,305 km/h,3.6 sec,"$211,000",Petrol,5,850 Nm
+LAMBORGHINI,HURACAN SPYDER,V10,"5,204 cc",610 hp,325 km/h,3.4 sec,"$287,000",Petrol,2,600 Nm
+LAMBORGHINI,AVENTADOR ROADSTER,V12,"6,498 cc",700 hp,350 km/h,3.0 sec,"$445,000",Petrol,2,690 Nm
+LAMBORGHINI,HURACAN PERFORMANTE SPYDER,V10,"5,204 cc",640 hp,325 km/h,3.1 sec,"$308,000",Petrol,2,600 Nm
+LAMBORGHINI,AVENTADOR S,V12,"6,498 cc",740 hp,350 km/h,2.9 sec,"$421,000",Petrol,2,690 Nm
+LAMBORGHINI,HURACAN EVO SPYDER,V10,"5,204 cc",640 hp,325 km/h,3.1 sec,"$287,000",Petrol,2,600 Nm
+LAMBORGHINI,URUS PERFORMANTE,V8,"3,996 cc",641 hp,305 km/h,3.3 sec,"$242,000",Petrol,5,850 Nm
+LAMBORGHINI,AVENTADOR ULTIMAE,V12,"6,498 cc",769 hp,355 km/h,2.8 sec,"$545,000",Petrol,2,720 Nm
+LAMBORGHINI,HURACAN EVO RWD,V10,"5,204 cc",610 hp,325 km/h,3.3 sec,"$258,000",Petrol,2,560 Nm
+LAMBORGHINI,AVENTADOR SVJ ROADSTER,V12,"6,498 cc",759 hp,350 km/h,2.9 sec,"$573,000",Petrol,2,720 Nm
+LAMBORGHINI,URUS S,V8,"3,996 cc",671 hp,305 km/h,3.3 sec,"$263,000",Petrol,5,850 Nm
+LAMBORGHINI,HURACAN STO,V10,"5,204 cc",640 hp,325 km/h,3.0 sec,"$327,000",Petrol,2,565 Nm
+LAMBORGHINI,AVENTADOR LP 780-4 ULTIMATE,V12,"6,498 cc",769 hp,355 km/h,2.8 sec,"$545,000",Petrol,2,720 Nm
+LAMBORGHINI,HURACAN EVO RWD SPYDER,V10,"5,204 cc",610 hp,325 km/h,3.3 sec,"$273,000",Petrol,2,600 Nm
+LAMBORGHINI,AVENTADOR SVJ XAGO,V12,"6,498 cc",759 hp,350 km/h,2.9 sec,"$603,000",Petrol,2,720 Nm
+LAMBORGHINI,URUS GRAPHITE CAPSULE,V8,"3,998 cc",641 hp,305 km/h,3.3 sec,"$253,000",Petrol,5,850 Nm
+LAMBORGHINI,HURACAN STO EVO,V10,"5,204 cc",640 hp,325 km/h,3.0 sec,"$342,000",Petrol,2,565 Nm
+LAMBORGHINI,AVENTADOR LP 780-4 ULTIMATE ROADSTER,V12,"6,498 cc",769 hp,355 km/h,2.8 sec,"$573,000",Petrol,2,720 Nm
+ROLLS ROYCE,GHOST,V12,"6,592 cc",591 hp,250 km/h,4.8 sec,"$332,000",Petrol,5,850 Nm
+ROLLS ROYCE,WRAITH,V12,"6,592 cc",624 hp,250 km/h,4.4 sec,"$330,000",Petrol,4,870 Nm
+ROLLS ROYCE,DAWN,V12,"6,592 cc",624 hp,250 km/h,4.9 sec,"$360,000",Petrol,4,870 Nm
+ROLLS ROYCE,CULLINAN,V12,"6,749 cc",563 hp,250 km/h,5.2 sec,"$325,000",Petrol,5,850 Nm
+ROLLS ROYCE,PHANTOM EXTENDED,V12,"6,749 cc",563 hp,250 km/h,5.3 sec,"$500,000",Petrol,5,900 Nm
+ROLLS ROYCE,GHOST EXTENDED,V12,"6,592 cc",591 hp,250 km/h,4.8 sec,"$370,000",Petrol,5,850 Nm
+ROLLS ROYCE,WRAITH BLACK BADGE,V12,"6,592 cc",624 hp,250 km/h,4.3 sec,"$360,000",Petrol,4,870 Nm
+ROLLS ROYCE,DAWN BLACK BADGE,V12,"6,592 cc",624 hp,250 km/h,4.8 sec,"$390,000",Petrol,4,870 Nm
+ROLLS ROYCE,CULLINAN BLACK BADGE,V12,"6,749 cc",563 hp,250 km/h,5.1 sec,"$350,000",Petrol,5,850 Nm
+ROLLS ROYCE,PHANTOM COUPE,V12,"6,749 cc",563 hp,250 km/h,5.3 sec,"$450,000",Petrol,4,870 Nm
+ROLLS ROYCE,GHOST COUPE,V12,"6,592 cc",591 hp,250 km/h,4.8 sec,"$340,000",Petrol,4,850 Nm
+ROLLS ROYCE,WRAITH COUPE,V12,"6,592 cc",624 hp,250 km/h,4.4 sec,"$330,000",Petrol,4,870 Nm
+ROLLS ROYCE,DAWN CONVERTIBLE,V12,"6,592 cc",624 hp,250 km/h,4.9 sec,"$380,000",Petrol,4,870 Nm
+ROLLS ROYCE,CULLINAN SUV,V12,"6,749 cc",563 hp,250 km/h,5.2 sec,"$320,000",Petrol,5,850 Nm
+MERCEDES,BENZ S-CLASS S 580,V8,"3,982 cc",496 hp,250 km/h,4.4 sec,"$116,000",Petrol,5,700 Nm
+MERCEDES,BENZ E-CLASS E 63 S,V8,"3,982 cc",603 hp,250 km/h,3.4 sec,"$104,000",Petrol,5,850 Nm
+MERCEDES,BENZ CLA 45 AMG,I4,1991 cc,382 hp,250 km/h,4.1 sec,"$53,000",Petrol,5,500 Nm
+MERCEDES,BENZ GLE 63 S,V8,"3,982 cc",603 hp,250 km/h,4.2 sec,"$113,000",Petrol,5,850 Nm
+MERCEDES,BENZ S-CLASS S 500,V6,"2,996 cc",429 hp,250 km/h,4.9 sec,"$109,000",Petrol,5,700 Nm
+MERCEDES,BENZ E-CLASS E 450,V6,"2,996 cc",362 hp,250 km/h,5.2 sec,"$62,000",Petrol,5,500 Nm
+MERCEDES,BENZ CLS 450,V6,"2,996 cc",362 hp,250 km/h,5.2 sec,"$70,000",Petrol,5,500 Nm
+MERCEDES,BENZ GT 53,V6,"2,996 cc",429 hp,250 km/h,4.5 sec,"$99,000",Petrol,5,700 Nm
+MERCEDES,BENZ GLE 450,V6,"2,996 cc",362 hp,250 km/h,5.5 sec,"$63,000",Petrol,5,500 Nm
+MERCEDES,BENZ A-CLASS A 45 S,I4,"1,991 cc",416 hp,250 km/h,3.9 sec,"$53,000",Petrol,5,500 Nm
+MERCEDES,BENZ C-CLASS C 43,V6,"2,996 cc",402 hp,250 km/h,4.7 sec,"$52,000",Petrol,5,520 Nm
+MERCEDES,BENZ E-CLASS E 350,I4,"1,991 cc",255 hp,250 km/h,5.7 sec,"$49,000",Petrol,5,500 Nm
+MERCEDES,BENZ GLE 350,I4,"1,991 cc",255 hp,250 km/h,6.1 sec,"$53,000",Petrol,5,500 Nm
+MERCEDES,BENZ GLC 43,V6,"2,996 cc",402 hp,250 km/h,4.7 sec,"$54,000",Petrol,5,520 Nm
+MERCEDES,BENZ GLA 45,I4,"1,991 cc",382 hp,250 km/h,4.3 sec,"$48,000",Petrol,5,500 Nm
+MERCEDES,BENZ GLC 350,I4,"1,991 cc",255 hp,250 km/h,6.1 sec,"$46,000",Petrol,5,500 Nm
+MERCEDES,BENZ GLE 53,V6,"2,996 cc",429 hp,250 km/h,5.2 sec,"$71,000",Petrol,5,620 Nm
+MERCEDES,BENZ S-CLASS S 350,I4,"1,991 cc",255 hp,250 km/h,6.5 sec,"$90,000",Petrol,5,500 Nm
+MERCEDES,BENZ EQS 53,ELECTRIC MOTOR,N/A,751 hp,250 km/h,3.4 sec,"$102,000",Electric,5,950 Nm
+MERCEDES,BENZ MAYBACH S 680,V12,"5,980 cc",630 hp,250 km/h,4.7 sec,"$200,000",Petrol,5,1000 Nm
+BMW,M5 CS,V8,"4,395 cc",627 hp,305 km/h,3.0 sec,"$142,000",Petrol,5,750 Nm
+BMW,M4 GTS,I6,"2,993 cc",493 hp,305 km/h,3.7 sec,"$133,000",Petrol,4,600 Nm
+BMW,M3 COMPETITION,I6,"2,993 cc",503 hp,285 km/h,3.5 sec,"$76,000",Petrol,5,650 Nm
+BMW,M2 CS,I6,"2,993 cc",444 hp,280 km/h,4.0 sec,"$83,000",Petrol,4,550 Nm
+BMW,X5 M COMPETITION,V8,"4,935 cc",523 hp,285 km/h,4.1 sec,"$114,000",Petrol,5,750 Nm
+BMW,X3 M COMPETITION,I6,"2,993 cc",503 hp,285 km/h,4.1 sec,"$69,000",Petrol,5,650 Nm
+BMW,M8 GRAN COUPE,V8,"4,395 cc",523 hp,305 km/h,3.3 sec,"$146,000",Petrol,5,750 Nm
+BMW,M850i DRIVE COUPE,V8,"4,935 cc",523 hp,285 km/h,3.7 sec,"$108,000",Petrol,4,750 Nm
+ROLLS ROYCE,DAWN BLACK BADGE VOLANTE,V12,"6,592 cc",563 hp,250 km/h,4.8 sec,"$398,000",Petrol,4,840 Nm
+ROLLS ROYCE,CULLINAN BLACK BADGE SUV,V12,"6,749 cc",563 hp,250 km/h,5.1 sec,"$381,000",Petrol,5,850 Nm
+ROLLS ROYCE,PHANTOM TRANQUILITY,V12,"6,749 cc",563 hp,250 km/h,5.3 sec,"$475,000",Petrol,5,900 Nm
+ROLLS ROYCE,GHOST ZENITH,V12,"6,749 cc",563 hp,250 km/h,4.9 sec,"$335,000",Petrol,5,900 Nm
+ROLLS ROYCE,WRAITH EAGLE VIII,V12,"6,592 cc",623 hp,250 km/h,4.5 sec,"$349,000",Petrol,4,800 Nm
+ROLLS ROYCE,PHANTOM ORCHID,V12,"6,749 cc",563 hp,250 km/h,5.3 sec,"$495,000",Petrol,5,900 Nm
+ROLLS ROYCE,GHOST AZURE,V12,"6,749 cc",563 hp,250 km/h,4.9 sec,"$355,000",Petrol,5,900 Nm
+ROLLS ROYCE,WRAITH KRYPTOS,V12,"6,592 cc",623 hp,250 km/h,4.5 sec,"$369,000",Petrol,4,800 Nm
+ROLLS ROYCE,DAWN SILVER BULLET,V12,"6,592 cc",563 hp,250 km/h,4.8 sec,"$418,000",Petrol,4,840 Nm
+ROLLS ROYCE,CULLINAN FUX ORANGE,V12,"6,749 cc",563 hp,250 km/h,5.1 sec,"$401,000",Petrol,5,850 Nm
+ROLLS ROYCE,PHANTOM CELESTIAL,V12,"6,749 cc",563 hp,250 km/h,5.3 sec,"$515,000",Petrol,5,900 Nm
+ROLLS ROYCE,GHOST MYSORE,V12,"6,749 cc",563 hp,250 km/h,4.9 sec,"$375,000",Petrol,5,900 Nm
+ROLLS ROYCE,WRAITH LUMINARY,V12,"6,592 cc",623 hp,250 km/h,4.5 sec,"$389,000",Petrol,4,800 Nm
+ROLLS ROYCE,DAWN BLACK BADGE ADAMAS,V12,"6,592 cc",563 hp,250 km/h,4.8 sec,"$439,000",Petrol,4,840 Nm
+ROLLS ROYCE,CULLINAN RED DIAMOND,V12,"6,749 cc",563 hp,250 km/h,5.1 sec,"$421,000",Petrol,5,850 Nm
+AUDI,R8 V10 PLUS,V10,"5,204 cc",610 hp,330 km/h,3.2 sec,"$194,000",Petrol,2,560 Nm
+AUDI,RS7 SPORTBACK,V8,"3,993 cc",591 hp,305 km/h,3.6 sec,"$114,000",Petrol,5,800 Nm
+AUDI,S8,V8,"3,993 cc",563 hp,305 km/h,4.3 sec,"$101,000",Petrol,5,800 Nm
+AUDI,RS6 AVANT,V8,"3,993 cc",591 hp,305 km/h,3.6 sec,"$109,000",Petrol,5,800 Nm
+AUDI,S7 SPORTBACK,V8,"3,993 cc",563 hp,305 km/h,4.3 sec,"$96,000",Petrol,5,650 Nm
+AUDI,A8,V6,"2,995 cc",335 hp,250 km/h,5.7 sec,"$86,000",Petrol,5,600 Nm
+AUDI,S5 COUPE,V6,"2,995 cc",349 hp,250 km/h,4.8 sec,"$64,000",Petrol,4,500 Nm
+AUDI,SQ5,V6,"2,995 cc",349 hp,250 km/h,5.4 sec,"$62,000",Petrol,5,500 Nm
+AUDI,S4 SEDAN,V6,"2,995 cc",349 hp,250 km/h,4.7 sec,"$59,000",Petrol,5,500 Nm
+AUDI,S3 SEDAN,I4,"1,984 cc",306 hp,250 km/h,4.8 sec,"$52,000",Petrol,5,400 Nm
+AUDI,Q7,V6,"2,995 cc",335 hp,250 km/h,6.3 sec,"$60,000",Petrol,7,600 Nm
+AUDI,Q5,I4,"1,984 cc",248 hp,240 km/h,6.3 sec,"$43,000",Petrol,5,500 Nm
+AUDI,A7,V6,"2,995 cc",335 hp,250 km/h,5.7 sec,"$68,000",Petrol,5,600 Nm
+AUDI,A6,V6,"2,995 cc",335 hp,250 km/h,5.7 sec,"$58,000",Petrol,5,600 Nm
+AUDI,A5 COUPE,I4,"1,984 cc",248 hp,240 km/h,6.3 sec,"$45,000",Petrol,4,500 Nm
+AUDI,A4,I4,"1,984 cc",248 hp,240 km/h,6.5 sec,"$39,000",Petrol,5,400 Nm
+AUDI,Q3,I4,"1,984 cc",248 hp,230 km/h,7.3 sec,"$35,000",Petrol,5,400 Nm
+AUDI,E-TRON,ELECTRIC,95 kwh,402 hp,200 km/h,5.5 sec,"$75,000",Electric,5,664 Nm
+AUDI,E-TRON SPORTBACK,ELECTRIC,95 kwh,402 hp,200 km/h,5.5 sec,"$78,000",Electric,5,664 Nm
+AUDI,TT COUPE,I4,"1,984 cc",248 hp,250 km/h,5.3 sec,"$49,000",Petrol,2,400 Nm
+BMW,I8 ROADSTER,ELECTRIC MOTOR,11.6 kwh,369 hp,250 km/h,4.4 sec,"$165,000",Hybrid,2,570 Nm
+BMW,330i,I4,"1,998 cc",255 hp,250 km/h,5.6 sec,"$45,000",Petrol,5,400 Nm
+BMW,M340i XDRIVE,I6,"2,998 cc",382 hp,250 km/h,4.1 sec,"$57,000",Petrol,5,500 Nm
+BMW,430i COUPE,I4,"1,998 cc",255 hp,250 km/h,5.8 sec,"$48,000",Petrol,4,400 Nm
+BMW,M4 COMPETITION,I6,"2,993 cc",503 hp,290 km/h,3.8 sec,"$81,000",Petrol,4,650 Nm
+BMW,530i,I4,"1,998 cc",248 hp,250 km/h,5.9 sec,"$57,000",Petrol,5,400 Nm
+BMW,M550i XDRIVE,V8,"4,395 cc",523 hp,250 km/h,3.6 sec,"$78,000",Petrol,5,650 Nm
+BMW,118i,I3,"1,499 cc",136 hp,213 km/h,8.5 sec,"$32,000",Petrol,5,220 Nm
+BMW,128ti,I4,"1,998 cc",261 hp,250 km/h,6.1 sec,"$42,000",Petrol,5,400 Nm
+BMW,M135i XDRIVE,I4,"1,998 cc",302 hp,250 km/h,4.8 sec,"$30,000",Petrol,5,450 Nm
+BMW,116D,I3,"1,496 cc",116 hp,200 km/h,10.3 sec,"$30,000",Diesel,5,280 Nm
+BMW,120D XDRIVE,I4,"1,995 cc",190 hp,230 km/h,6.9 sec,"$38,000",Diesel,5,400 Nm
+BMW,116i,I3,"1,499 cc",109 hp,200 km/h,10.9 sec,"$28,000",Petrol,5,200 Nm
+BMW,118D,I4,"1,995 cc",150 hp,216 km/h,8.4 sec,"$34,000",Diesel,5,380 Nm
+BMW,120i,I4,"1,998 cc",178 hp,230 km/h,7.1 sec,"$37,000",Petrol,5,300 Nm
+BMW,125i,I4,"1,998 cc",224 hp,240 km/h,6.1 sec,"$42,000",Petrol,5,400 Nm
+BMW,114D,I3,"1,496 cc",95 hp,185 km/h,12.2 sec,"$27,000",Diesel,5,270 Nm
+BMW,114i,I4,"1,598 cc",102 hp,195 km/h,11.2 sec,"$26,000",Petrol,5,200 Nm
+BMW,125D,I4,"1,995 cc",224 hp,240 km/h,6.3 sec,"$44,000",Diesel,5,400 Nm
+BMW,118i XDRIVE,I3,"1,499 cc",136 hp,211 km/h,8.9 sec,"$34,000",Petrol,5,250 Nm
+BMW,116D EFFICIENTDYNAMICS,I3,"1,496 cc",116 hp,200 km/h,10.9 sec,"$30,000",Diesel,5,270 Nm
+BMW,118i SPORTLINE,I3,"1,499 cc",136 hp,213 km/h,8.5 sec,"$35,000",Petrol,5,250 Nm
+BMW,118i M SPORT,I3,"1,499 cc",136 hp,213 km/h,8.5 sec,"$37,000",Petrol,5,250 Nm
+BMW,120i M SPORT,I4,"1,998 cc",178 hp,230 km/h,7.1 sec,"$39,000",Petrol,5,300 Nm
+BMW,116i EFFICIENTDYNAMICS,I4,"1,598 cc",109 hp,195 km/h,10.9 sec,"$29,000",Petrol,5,200 Nm
+BMW,116D ADVANTAGE,I3,"1,496 cc",116 hp,200 km/h,10.5 sec,"$31,000",Diesel,5,270 Nm
+BMW,120D EFFICIENTDYNAMICS,I4,"1,995 cc",163 hp,225 km/h,7.7 sec,"$39,000",Diesel,5,400 Nm
+BMW,118i SHADOW LINE,I3,"1,499 cc",136 hp,213 km/h,8.5 sec,"$36,000",Petrol,5,250 Nm
+BMW,118D SPORT LINE,I4,"1,995 cc",150 hp,216 km/h,8.4 sec,"$36,000",Diesel,5,380 Nm
+BMW,120i XDRIVE,I4,"1,998 cc",178 hp,230 km/h,7.2 sec,"$40,000",Petrol,5,300 Nm
+BMW,114D SPORT LINE,I3,"1,496 cc",95 hp,185 km/h,12.2 sec,"$28,000",Diesel,5,270 Nm
+BMW,118i URBAN LINE,I3,"1,499 cc",136 hp,213 km/h,8.5 sec,"$35,000",Petrol,5,250 Nm
+VOLVO,XC90,I6,"1,969 cc",247 hp,200 km/h,6.5 sec,"$60,000",Petrol/Diesel,7,400 Nm
+VOLVO,XC60,I6,"1,969 cc",247 hp,220 km/h,6.4 sec,"$55,000",Petrol/Diesel,5,400 Nm
+VOLVO,S90,I6,"1,969 cc",295 hp,250 km/h,5.9 sec,"$60,000",Petrol/Diesel,5,400 Nm
+KIA,SPORTAGE LX,I4,"2,480 cc",187 hp,200 km/h,8.0 sec,"$27,000",Petrol,5,250 Nm
+KIA,SPORTAGE EX,I4,"2,480 cc",187 hp,200 km/h,8.0 sec,"$30,000",Petrol,5,250 Nm
+KIA,SPORTAGE GT-LINE,I4,"2,480 cc",187 hp,200 km/h,8.0 sec,"$32,000",Petrol,5,350 Nm
+KIA,SPORTAGE SX TURBO,I4,"1,998 cc",240 hp,210 km/h,6.7 sec,"$36,000",Petrol,5,400 Nm
+KIA,SPORTAGE NIGHTFALL EDITION,I4,"2,480 cc",187 hp,200 km/h,8.0 sec,"$33,000",Petrol,5,350 Nm
+HONDA,CIVIC TYPE R,I4,"1,996 cc",315 hp,272 km/h,5.7 sec,"$44,000",Petrol,5,400 Nm
+KIA,SPORTAGE PHEV,I4 + ELECTRIC,"1,600 cc / 13.8 kwh",261 hp,180 km/h,8.0 sec,"$41,000",Plug-in Hybrid,5,350 Nm
+KIA,SPORTAGE 2024 BASE MODEL,I4,"2,480 cc",187 hp,200 km/h,8.0 sec,"$26,000",Petrol,5,250 Nm
+KIA,SPORTAGE 2024 TOP TRIM,I4,"1,998 cc",240 hp,210 km/h,6.7 sec,"$38,000",Petrol,5,400 Nm
+KIA,SPORTAGE 2024 BASE AWD,I4,"2,480 cc",187 hp,200 km/h,8.3 sec,"$29,000",Petrol/AWD,5,250 Nm
+KIA,SPORTAGE X-LINE,I4,"2,480 cc",187 hp,200 km/h,8.0 sec,"$32,500",Petrol,5,350 Nm
+KIA,SPORTAGE 2024 S TRIM,I4,"2,480 cc",187 hp,200 km/h,8.2 sec,"$28,000",Petrol,5,250 Nm
+HONDA,ACCORD,I4,"1,498 cc",192 hp,201 km/h,7.1 sec,"$29,400",Petrol,5,370 Nm
+KIA,SPORTAGE 2024 HYBRID AWD,I4 + ELECTRIC,"1,600 cc / 1.49 kwh",227 hp,180 km/h,8.0 sec,"$37,000",Hybrid,5,350 Nm
+KIA,SPORTAGE 2024 PLUG-IN HYBRID AWD,I4 + ELECTRIC,"1,598 cc / 13.8 kwh",261 hp,180 km/h,7.9 sec,"$42,000",Plug-in Hybrid,5,350 Nm
+KIA,SPORTAGE 2024 X-PRO,I4,"2,480 cc",187 hp,200 km/h,8.1 sec,"$36,000",Petrol,5,400 Nm
+KIA,SPORTAGE 2024 X-PRO PRESTIGE,I4,"2,480 cc",187 hp,200 km/h,8.1 sec,"$38,000",Petrol,5,400 Nm
+KIA,SPORTAGE 2024 SX TURBO AWD,I4,"1,998 cc",240 hp,210 km/h,6.5 sec,"$40,000",Petrol/AWD,5,400 Nm
+KIA,SPORTAGE 2024 BASE FWD,I4,"2,480 cc",187 hp,200 km/h,8.5 sec,"$26,500",Petrol,5,250 Nm
+HONDA,CR-V,I4,"1,498 cc",190 hp,186 km/h,8.2 sec,"$30,000",Petrol/Hybrid,5,400 Nm
+HONDA,PILOT,V6,"3,471 cc",285 hp,209 km/h,6.3 sec,"$40,000",Petrol,8,360 Nm
+HONDA,CIVIC HATCHBACK,I4,"1,498 cc",180 hp,220 km/h,6.8 sec,"$26,350",Petrol,5,300 Nm
+TOYOTA,CAMRY,V6,"3,500 cc",301 hp,220 km/h,6.0 sec,"$27,000",Petrol/Hybrid,5,250 Nm
+TOYOTA,COROLLA,I4,"1,798 cc",139 hp,180 km/h,9.4 sec,"$22,500",Petrol/Hybrid,5,200 Nm
+TOYOTA,PRIUS,I4,"1,798 cc",121 hp,180 km/h,10.5 sec,"$26,700",Hybrid,5,142 Nm
+TOYOTA,RAV4,I4,"2,494 cc",203 hp,200 km/h,8.1 sec,"$27,100",Petrol/Hybrid,5,400 Nm
+TOYOTA,HIGHLANDER,V6,"3,456 cc",295 hp,220 km/h,7.2 sec,"$38,400",Petrol/Hybrid,7,370 Nm
+TOYOTA,4RUNNER,V6,"3,956 cc",270 hp,200 km/h,7.5 sec,"$37,400",Petrol,5,400 Nm
+TOYOTA,TACOMA,I4,"2,694 cc",159 hp,180 km/h,9.5 sec,"$26,400",Petrol,5,400 Nm
+TOYOTA,TUNDRA,V8,"5,663 cc",381 hp,220 km/h,6.7 sec,"$39,900",Petrol,5,650 Nm
+TOYOTA,AVALON,V6,"3,456 cc",301 hp,220 km/h,6.9 sec,"$41,400",Petrol,5,400 Nm
+TOYOTA,MIRAI,I4,"1,798 cc",151 hp,180 km/h,9.2 sec,"$52,400",Hydrogen,5,335 Nm
+TOYOTA,SIENNA,V6,"2,494 cc",245 hp,190 km/h,8.0 sec,"$44,150",Petrol/Hybrid,7,360 Nm
+TOYOTA,VENZA,I4,"2,494 cc",219 hp,200 km/h,7.5 sec,"$33,400",Hybrid,5,400 Nm
+TOYOTA,HIGHLANDER HYBRID,V6,"3,456 cc",240 hp,220 km/h,8.2 sec,"$40,400",Hybrid,7,350 Nm
+TOYOTA,LAND CRUISER PRADO,V6,"3,956 cc",282 hp,200 km/h,7.2 sec,"$49,400",Petrol/Diesel,7,450 Nm
+TOYOTA,TUNDRA HYBRID,V6,"3,456 cc",344 hp,220 km/h,6.2 sec,"$43,400",Hybrid,5,650 Nm
+TOYOTA,YARIS,I4,"1,496 cc",106 hp,180 km/h,11.2 sec,"$18,400",Petrol,5,150 Nm
+TOYOTA,C-HR,I4,"1,986 cc",144 hp,200 km/h,10.2 sec,"$24,400",Petrol/Hybrid,5,250 Nm
+TOYOTA,BZ4X,ELECTRIC,"64.8 kwh",218 hp,200 km/h,7.5 sec,"$43,400",Electric,5,330 Nm
+TOYOTA,CROWN,HYBRID,"2,494 cc",236 hp,200 km/h,7.6 sec,"$38,400",Hybrid,5,400 Nm
+TOYOTA,MR2,I4,"1,986 cc",168 hp,200 km/h,6.9 sec,"$29,000",Petrol,2,400 Nm
+TOYOTA,CELICA,I4,"1,986 cc",140 hp,200 km/h,8.5 sec,"$25,000",Petrol,5,250 Nm
+HONDA,CITY,I4,"1,497 cc",119 hp,180 km/h,10.2 sec,"$15,400",Petrol/Hybrid,5,145 Nm
+HONDA,CIVIC,I4,"1,996 cc",158 hp,200 km/h,8.5 sec,"$20,400",Petrol,5,400 Nm
+HYUNDAI,I10,I4,"1,197 cc",87 hp,160 km/h,12.2 sec,"$12,400",Petrol,5,120 Nm
+HYUNDAI,I20,I4,"1,396 cc",99 hp,180 km/h,10.5 sec,"$15,400",Petrol/Hybrid,5,250 Nm
+HYUNDAI,ELANTRA,I4,"1,999 cc",147 hp,200 km/h,9.5 sec,"$18,400",Petrol/Hybrid,5,250 Nm
+MAHINDRA,XUV500,I4,"2,179 cc",155 hp,180 km/h,10.5 sec,"$25,000",Diesel,7,360 Nm
+MAHINDRA,THAR,I4,"2,184 cc",150 hp,155 km/h,11.5 sec,"$22,000",Diesel,4,300 Nm
+MAHINDRA,SCORPIO,I4,"2,179 cc",140 hp,160 km/h,12.0 sec,"$20,000",Diesel,7,320 Nm
+MAHINDRA,BOLERO,I4,"2,523 cc",76 hp,130 km/h,15.0 sec,"$12,000",Diesel,7,195 Nm
+MAHINDRA,XUV300,I4,"1,497 cc",117 hp,180 km/h,10.0 sec,"$18,000",Diesel,5,300 Nm
+MAHINDRA,MARAZZO,I4,"1,497 cc",121 hp,170 km/h,11.0 sec,"$19,000",Diesel,8,300 Nm
+MAHINDRA,ALTURAS G4,I4,"2,157 cc",181 hp,190 km/h,9.5 sec,"$35,000",Diesel,7,420 Nm
+MAHINDRA,KUV100,I4,"1,198 cc",77 hp,150 km/h,14.0 sec,"$10,000",Petrol,6,190 Nm
+MCLAREN,P1,V8,"3,799 cc",903 hp,350 km/h,2.8 sec,"$1,150,000",Hybrid,2,900 Nm
+MCLAREN,SENNA,V8,"3,994 cc",789 hp,335 km/h,2.8 sec,"$1,000,000",Petrol,2,800 Nm
+MCLAREN,SPEEDTAIL,V8,"3,994 cc",1035 hp,403 km/h,2.9 sec,"$2,250,000",Hybrid,2,1150 Nm
+MCLAREN,ELVA,V8,"3,994 cc",804 hp,328 km/h,3.0 sec,"$1,690,000",Petrol,2,800 Nm
+MCLAREN,GT,V8,"3,994 cc",612 hp,326 km/h,3.2 sec,"$210,000",Petrol,2,630 Nm
+MCLAREN,600LT,V8,"3,799 cc",592 hp,328 km/h,2.9 sec,"$242,500",Petrol,2,620 Nm
+MCLAREN,570S,V8,"3,799 cc",562 hp,328 km/h,3.2 sec,"$188,600",Petrol,2,600 Nm
+MCLAREN,540C,V8,"3,799 cc",533 hp,320 km/h,3.5 sec,"$152,000",Petrol,2,540 Nm
+MCLAREN,ARTURA,V6,"2,993 cc",671 hp,330 km/h,3.0 sec,"$225,000",Hybrid,2,720 Nm
+MCLAREN,765LT,V8,"3,994 cc",755 hp,330 km/h,2.8 sec,"$358,000",Petrol,2,800 Nm
+PORSCHE,911 TURBO S,FLAT-6,"3,745 cc",640 hp,330 km/h,2.7 sec,"$230,000",Petrol,4,800 Nm
+PORSCHE,911 GT3 RS,FLAT-6,"3,996 cc",518 hp,312 km/h,3.2 sec,"$223,800",Petrol,2,465 Nm
+PORSCHE,918 SPYDER,V8,"4,593 cc",887 hp,345 km/h,2.5 sec,"$845,000",Hybrid,2,1280 Nm
+PORSCHE,TAYCAN TURBO S,ELECTRIC,93.4 kwh,750 hp,260 km/h,2.8 sec,"$185,000",Electric,4,1050 Nm
+PORSCHE,PANAMERA TURBO S,V8,"3,996 cc",620 hp,315 km/h,3.1 sec,"$187,400",Petrol,4,820 Nm
+PORSCHE,CAYENNE TURBO GT,V8,"3,996 cc",631 hp,300 km/h,3.3 sec,"$179,000",Petrol,5,850 Nm
+PORSCHE,MACAN TURBO,V6,"2,995 cc",434 hp,270 km/h,4.3 sec,"$84,300",Petrol,5,550 Nm
+PORSCHE,BOXSTER GTS,FLAT-6,"3,995 cc",394 hp,293 km/h,4.0 sec,"$92,400",Petrol,2,420 Nm
+PORSCHE,CAYMAN GT4,FLAT-6,"3,995 cc",414 hp,304 km/h,4.2 sec,"$100,550",Petrol,2,420 Nm
+PORSCHE,911 CARRERA,FLAT-6,"2,981 cc",379 hp,293 km/h,4.0 sec,"$101,200",Petrol,4,450 Nm
+BUGATTI,CHIRON,W16,"7,993 cc",1479 hp,420 km/h,2.4 sec,"$3,000,000",Petrol,2,1600 Nm
+BUGATTI,VEYRON,W16,"7,993 cc",1001 hp,408 km/h,2.5 sec,"$1,700,000",Petrol,2,1250 Nm
+BUGATTI,DIVO,W16,"7,993 cc",1479 hp,380 km/h,2.4 sec,"$5,800,000",Petrol,2,1600 Nm
+BUGATTI,CENTODIECI,W16,"7,993 cc",1577 hp,380 km/h,2.4 sec,"$9,000,000",Petrol,2,1600 Nm
+BUGATTI,LA VOITURE NOIRE,W16,"7,993 cc",1479 hp,420 km/h,2.4 sec,"$18,700,000",Petrol,2,1600 Nm
+BUGATTI,BOLIDE,W16,"7,993 cc",1825 hp,500 km/h,2.1 sec,"$4,700,000",Petrol,2,1850 Nm
+BUGATTI,CHIRON SUPER SPORT,W16,"7,993 cc",1578 hp,440 km/h,2.3 sec,"$3,900,000",Petrol,2,1600 Nm
+BUGATTI,CHIRON PUR SPORT,W16,"7,993 cc",1479 hp,350 km/h,2.3 sec,"$3,600,000",Petrol,2,1600 Nm
+KOENIGSEGG,JESKO,V8,"5,000 cc",1600 hp,480 km/h,2.5 sec,"$2,800,000",Petrol,2,1500 Nm
+KOENIGSEGG,REGERA,V8,"5,000 cc",1500 hp,410 km/h,2.7 sec,"$1,900,000",Hybrid,2,2000 Nm
+KOENIGSEGG,AGERA RS,V8,"5,000 cc",1160 hp,457 km/h,2.8 sec,"$2,500,000",Petrol,2,1280 Nm
+KOENIGSEGG,GEMERA,I3,"2,000 cc",1700 hp,400 km/h,1.9 sec,"$1,700,000",Hybrid,4,3500 Nm
+KOENIGSEGG,CC850,V8,"5,000 cc",1385 hp,400 km/h,2.6 sec,"$3,650,000",Petrol,2,1385 Nm
+PAGANI,HUAYRA,V12,"5,980 cc",730 hp,383 km/h,2.8 sec,"$2,600,000",Petrol,2,1000 Nm
+PAGANI,ZONDA,V12,"7,291 cc",760 hp,355 km/h,3.0 sec,"$1,700,000",Petrol,2,780 Nm
+PAGANI,HUAYRA BC,V12,"5,980 cc",789 hp,383 km/h,2.7 sec,"$2,800,000",Petrol,2,1100 Nm
+PAGANI,HUAYRA ROADSTER BC,V12,"5,980 cc",789 hp,383 km/h,2.8 sec,"$3,500,000",Petrol,2,1100 Nm
+PAGANI,IMOLA,V12,"5,980 cc",827 hp,375 km/h,2.8 sec,"$5,400,000",Petrol,2,1100 Nm
+TESLA,MODEL S PLAID,ELECTRIC,100 kwh,1020 hp,322 km/h,2.1 sec,"$108,490",Electric,5,1420 Nm
+TESLA,MODEL X PLAID,ELECTRIC,100 kwh,1020 hp,262 km/h,2.5 sec,"$119,990",Electric,6,1420 Nm
+TESLA,MODEL 3 PERFORMANCE,ELECTRIC,82 kwh,510 hp,261 km/h,3.3 sec,"$52,990",Electric,5,660 Nm
+TESLA,MODEL Y PERFORMANCE,ELECTRIC,82 kwh,456 hp,250 km/h,3.7 sec,"$54,990",Electric,5,660 Nm
+TESLA,ROADSTER,ELECTRIC,200 kwh,1000 hp,400 km/h,1.9 sec,"$200,000",Electric,4,1050 Nm
+TESLA,CYBERTRUCK,ELECTRIC,200 kwh,800 hp,210 km/h,2.9 sec,"$69,900",Electric,6,1356 Nm
+RIMAC,NEVERA,ELECTRIC,120 kwh,1914 hp,412 km/h,1.85 sec,"$2,400,000",Electric,2,2360 Nm
+RIMAC,CONCEPT ONE,ELECTRIC,82 kwh,1224 hp,355 km/h,2.5 sec,"$1,000,000",Electric,2,1600 Nm
+LUCID,AIR SAPPHIRE,ELECTRIC,118 kwh,1234 hp,330 km/h,2.0 sec,"$249,000",Electric,5,1430 Nm
+LUCID,AIR DREAM EDITION,ELECTRIC,118 kwh,1111 hp,270 km/h,2.5 sec,"$169,000",Electric,5,1390 Nm
+LOTUS,EVIJA,ELECTRIC,70 kwh,1972 hp,320 km/h,2.8 sec,"$2,000,000",Electric,2,1700 Nm
+LOTUS,EMIRA,V6,"3,456 cc",400 hp,290 km/h,4.2 sec,"$77,100",Petrol,2,430 Nm
+LOTUS,ELETRE,ELECTRIC,112 kwh,905 hp,265 km/h,2.95 sec,"$107,000",Electric,5,985 Nm
+BENTLEY,CONTINENTAL GT SPEED,W12,"5,950 cc",650 hp,335 km/h,3.6 sec,"$274,900",Petrol,4,900 Nm
+BENTLEY,FLYING SPUR,W12,"5,950 cc",626 hp,333 km/h,3.8 sec,"$214,600",Petrol,5,900 Nm
+BENTLEY,BENTAYGA SPEED,W12,"5,950 cc",626 hp,306 km/h,3.9 sec,"$246,000",Petrol,5,900 Nm
+BENTLEY,BACALAR,W12,"5,950 cc",650 hp,320 km/h,3.5 sec,"$1,900,000",Petrol,2,900 Nm
+BENTLEY,MULLINER BATUR,W12,"5,950 cc",730 hp,320 km/h,3.4 sec,"$2,000,000",Petrol,2,1000 Nm
+LEXUS,LC 500,V8,"4,969 cc",471 hp,270 km/h,4.7 sec,"$93,050",Petrol,4,540 Nm
+LEXUS,LS 500,V6,"3,445 cc",416 hp,250 km/h,4.6 sec,"$76,000",Petrol,5,600 Nm
+LEXUS,LFA,V10,"4,805 cc",552 hp,325 km/h,3.7 sec,"$375,000",Petrol,2,480 Nm
+LEXUS,RX 500h,V6,"2,393 cc",367 hp,250 km/h,6.2 sec,"$58,000",Hybrid,5,550 Nm
+LEXUS,GX 550,V6,"3,444 cc",349 hp,200 km/h,7.1 sec,"$64,250",Petrol,7,650 Nm
+JAGUAR,F-TYPE R,V8,"5,000 cc",575 hp,300 km/h,3.5 sec,"$103,200",Petrol,2,700 Nm
+JAGUAR,XJ220,V6,"3,498 cc",542 hp,341 km/h,3.6 sec,"$700,000",Petrol,2,644 Nm
+JAGUAR,I-PACE,ELECTRIC,90 kwh,394 hp,200 km/h,4.8 sec,"$71,300",Electric,5,696 Nm
+JAGUAR,F-PACE SVR,V8,"5,000 cc",550 hp,286 km/h,4.0 sec,"$83,000",Petrol,5,700 Nm
+JAGUAR,XE SV PROJECT 8,V8,"5,000 cc",592 hp,322 km/h,3.3 sec,"$187,000",Petrol,4,700 Nm
+ALFA ROMEO,GIULIA GTA,V6,"2,891 cc",540 hp,305 km/h,3.6 sec,"$175,000",Petrol,4,600 Nm
+ALFA ROMEO,STELVIO QUADRIFOGLIO,V6,"2,891 cc",505 hp,283 km/h,3.8 sec,"$90,000",Petrol,5,600 Nm
+ALFA ROMEO,4C SPIDER,I4,"1,742 cc",237 hp,258 km/h,4.5 sec,"$66,900",Petrol,2,350 Nm
+ALFA ROMEO,8C COMPETIZIONE,V8,"4,691 cc",450 hp,293 km/h,4.2 sec,"$300,000",Petrol,2,470 Nm
+ALFA ROMEO,TONALE,I4,"1,332 cc",275 hp,220 km/h,6.2 sec,"$42,995",Hybrid,5,400 Nm
+GENESIS,G90,V8,"5,000 cc",420 hp,250 km/h,5.1 sec,"$88,400",Petrol,5,544 Nm
+GENESIS,G80,V6,"3,470 cc",375 hp,270 km/h,5.0 sec,"$56,500",Petrol,5,530 Nm
+GENESIS,GV80,V6,"3,470 cc",375 hp,250 km/h,5.5 sec,"$60,000",Petrol,7,530 Nm
+GENESIS,GV70,V6,"3,470 cc",375 hp,250 km/h,5.1 sec,"$50,000",Petrol,5,530 Nm
+GENESIS,G70,V6,"3,300 cc",365 hp,270 km/h,4.5 sec,"$45,000",Petrol,5,510 Nm
+MASERATI,MC20,V6,"3,000 cc",621 hp,323 km/h,2.9 sec,"$210,000",Petrol,2,730 Nm
+MASERATI,QUATTROPORTE,V8,"3,799 cc",580 hp,310 km/h,4.5 sec,"$120,000",Petrol,5,730 Nm
+MASERATI,GHIBLI,V6,"3,000 cc",424 hp,286 km/h,4.7 sec,"$79,000",Petrol,5,580 Nm
+MASERATI,LEVANTE,V6,"3,000 cc",424 hp,264 km/h,5.2 sec,"$85,000",Petrol,5,580 Nm
+MASERATI,GRANTURISMO,V8,"4,700 cc",454 hp,299 km/h,4.7 sec,"$150,000",Petrol,4,520 Nm
+LINCOLN,NAVIGATOR,V6,"3,500 cc",440 hp,200 km/h,5.5 sec,"$77,635",Petrol,8,691 Nm
+LINCOLN,AVIATOR,V6,"3,000 cc",600 hp,210 km/h,4.9 sec,"$69,985",Hybrid,7,775 Nm
+LINCOLN,CONTINENTAL,V6,"3,000 cc",400 hp,250 km/h,5.1 sec,"$50,000",Petrol,5,542 Nm
+LINCOLN,CORSAIR,I4,"2,000 cc",295 hp,200 km/h,6.9 sec,"$45,000",Petrol,5,393 Nm
+LINCOLN,NAUTILUS,V6,"2,700 cc",335 hp,210 km/h,6.2 sec,"$50,000",Petrol,5,515 Nm
+CADILLAC,ESCALADE,V8,"6,162 cc",420 hp,200 km/h,5.9 sec,"$76,295",Petrol,8,623 Nm
+CADILLAC,CT5-V BLACKWING,V8,"6,162 cc",668 hp,322 km/h,3.6 sec,"$84,990",Petrol,5,893 Nm
+CADILLAC,LYRIQ,ELECTRIC,102 kwh,500 hp,200 km/h,5.3 sec,"$59,990",Electric,5,610 Nm
+CADILLAC,CT4-V,V6,"2,700 cc",325 hp,270 km/h,4.8 sec,"$45,690",Petrol,5,468 Nm
+CADILLAC,CELESTIQ,ELECTRIC,111 kwh,600 hp,200 km/h,3.8 sec,"$300,000",Electric,4,868 Nm
+LAND ROVER,RANGE ROVER,V8,"4,400 cc",523 hp,261 km/h,4.5 sec,"$104,500",Petrol,5,750 Nm
+LAND ROVER,DEFENDER,V8,"5,000 cc",518 hp,240 km/h,5.0 sec,"$97,500",Petrol,5,625 Nm
+LAND ROVER,DISCOVERY,V6,"2,996 cc",355 hp,209 km/h,6.5 sec,"$56,000",Petrol,7,500 Nm
+LAND ROVER,RANGE ROVER SPORT,V8,"4,400 cc",523 hp,261 km/h,4.5 sec,"$79,500",Petrol,5,750 Nm
+LAND ROVER,RANGE ROVER VELAR,V8,"5,000 cc",542 hp,274 km/h,4.3 sec,"$61,000",Petrol,5,700 Nm
+JEEP,GRAND CHEROKEE TRACKHAWK,V8,"6,166 cc",707 hp,290 km/h,3.5 sec,"$86,200",Petrol,5,881 Nm
+JEEP,WRANGLER RUBICON 392,V8,"6,400 cc",470 hp,175 km/h,4.5 sec,"$73,500",Petrol,5,637 Nm
+JEEP,GRAND WAGONEER,V8,"6,400 cc",471 hp,180 km/h,5.7 sec,"$86,995",Petrol,7,617 Nm
+JEEP,WAGONEER,V8,"5,700 cc",392 hp,175 km/h,6.1 sec,"$57,995",Petrol,7,538 Nm
+JEEP,GRAND CHEROKEE L,V8,"5,700 cc",357 hp,180 km/h,6.3 sec,"$62,000",Petrol,7,528 Nm
+DODGE,CHALLENGER SRT DEMON 170,V8,"6,166 cc",1025 hp,283 km/h,1.66 sec,"$96,666",E85,5,1289 Nm
+DODGE,CHARGER SRT HELLCAT,V8,"6,166 cc",717 hp,328 km/h,3.6 sec,"$69,995",Petrol,5,881 Nm
+DODGE,DURANGO SRT HELLCAT,V8,"6,166 cc",710 hp,290 km/h,3.5 sec,"$80,995",Petrol,6,875 Nm
+DODGE,VIPER ACR,V10,"8,382 cc",645 hp,285 km/h,3.0 sec,"$118,795",Petrol,2,813 Nm
+DODGE,RAM TRX,V8,"6,166 cc",702 hp,180 km/h,4.5 sec,"$76,780",Petrol,5,881 Nm
+CHEVROLET,CORVETTE Z06,V8,"5,500 cc",670 hp,312 km/h,2.6 sec,"$111,295",Petrol,2,623 Nm
+CHEVROLET,CAMARO ZL1,V8,"6,162 cc",650 hp,318 km/h,3.5 sec,"$64,195",Petrol,4,881 Nm
+CHEVROLET,TAHOE,V8,"5,328 cc",355 hp,175 km/h,7.0 sec,"$49,000",Petrol,8,519 Nm
+CHEVROLET,SILVERADO 1500,V8,"5,328 cc",355 hp,170 km/h,7.2 sec,"$34,600",Petrol,6,519 Nm
+CHEVROLET,SUBURBAN,V8,"5,328 cc",355 hp,175 km/h,7.5 sec,"$51,700",Petrol,8,519 Nm
+FORD,GT,V6,"3,497 cc",647 hp,348 km/h,3.0 sec,"$500,000",Petrol,2,746 Nm
+FORD,MUSTANG SHELBY GT500,V8,"5,163 cc",760 hp,290 km/h,3.4 sec,"$72,900",Petrol,4,847 Nm
+FORD,F-150 RAPTOR R,V8,"5,200 cc",700 hp,175 km/h,4.5 sec,"$109,145",Petrol,5,868 Nm
+FORD,BRONCO RAPTOR,V6,"3,000 cc",418 hp,160 km/h,5.6 sec,"$69,995",Petrol,5,597 Nm
+FORD,EXPEDITION,V6,"3,500 cc",440 hp,175 km/h,6.0 sec,"$52,810",Petrol,8,637 Nm
+GMC,HUMMER EV,ELECTRIC,200 kwh,1000 hp,170 km/h,3.0 sec,"$108,700",Electric,5,1590 Nm
+GMC,SIERRA 1500 AT4X,V8,"6,166 cc",420 hp,180 km/h,5.8 sec,"$72,000",Petrol,5,623 Nm
+GMC,YUKON DENALI,V8,"6,166 cc",420 hp,175 km/h,6.0 sec,"$76,000",Petrol,8,623 Nm
+GMC,CANYON AT4X,V6,"2,700 cc",310 hp,160 km/h,6.5 sec,"$54,000",Petrol,5,430 Nm
+GMC,ACADIA AT4,V6,"3,564 cc",310 hp,200 km/h,6.8 sec,"$47,000",Petrol,7,366 Nm
+SUBARU,WRX STI,BOXER-4,"2,457 cc",310 hp,255 km/h,5.2 sec,"$37,245",Petrol,5,393 Nm
+SUBARU,BRZ,BOXER-4,"2,387 cc",228 hp,226 km/h,6.2 sec,"$27,995",Petrol,4,249 Nm
+SUBARU,OUTBACK XT,BOXER-4,"2,387 cc",260 hp,200 km/h,6.4 sec,"$38,995",Petrol,5,376 Nm
+SUBARU,FORESTER XT,BOXER-4,"2,387 cc",260 hp,195 km/h,6.8 sec,"$33,000",Petrol,5,376 Nm
+SUBARU,CROSSTREK,BOXER-4,"2,498 cc",182 hp,190 km/h,8.2 sec,"$24,995",Petrol,5,240 Nm
+MAZDA,MX-5 MIATA,I4,"1,998 cc",181 hp,219 km/h,6.5 sec,"$26,830",Petrol,2,205 Nm
+MAZDA,3 TURBO,I4,"2,488 cc",250 hp,235 km/h,6.0 sec,"$32,450",Petrol,5,434 Nm
+MAZDA,CX-5 TURBO,I4,"2,488 cc",250 hp,213 km/h,6.4 sec,"$39,650",Petrol,5,434 Nm
+MAZDA,CX-9,I4,"2,488 cc",250 hp,211 km/h,7.1 sec,"$37,300",Petrol,7,434 Nm
+MAZDA,RX-7,ROTARY,"1,308 cc",276 hp,250 km/h,5.1 sec,"$45,000",Petrol,4,294 Nm
+INFINITI,Q60 RED SPORT,V6,"3,000 cc",400 hp,250 km/h,4.5 sec,"$55,000",Petrol,4,475 Nm
+INFINITI,Q50 RED SPORT,V6,"3,000 cc",400 hp,250 km/h,4.5 sec,"$45,000",Petrol,5,475 Nm
+INFINITI,QX80,V8,"5,600 cc",400 hp,210 km/h,5.7 sec,"$70,600",Petrol,8,560 Nm
+INFINITI,QX60,V6,"3,500 cc",295 hp,200 km/h,7.3 sec,"$48,550",Petrol,7,371 Nm
+INFINITI,QX50,I4,"2,000 cc",268 hp,230 km/h,6.5 sec,"$38,350",Petrol,5,380 Nm
+ACURA,NSX TYPE S,V6,"3,493 cc",600 hp,307 km/h,2.9 sec,"$169,500",Hybrid,2,667 Nm
+ACURA,TLX TYPE S,V6,"3,000 cc",355 hp,250 km/h,5.0 sec,"$52,300",Petrol,5,354 Nm
+ACURA,MDX TYPE S,V6,"3,000 cc",355 hp,210 km/h,5.7 sec,"$67,000",Petrol,7,354 Nm
+ACURA,RDX A-SPEC,I4,"2,000 cc",272 hp,200 km/h,6.2 sec,"$42,800",Petrol,5,370 Nm
+ACURA,INTEGRA TYPE S,I4,"2,000 cc",320 hp,240 km/h,5.0 sec,"$51,995",Petrol,5,420 Nm
+PEUGEOT,508 PSE,I4,"1,598 cc",360 hp,250 km/h,5.2 sec,"$52,000",Hybrid,5,520 Nm
+PEUGEOT,3008 GT,I4,"1,598 cc",300 hp,235 km/h,5.9 sec,"$42,000",Hybrid,5,520 Nm
+PEUGEOT,208 GTI,I4,"1,598 cc",208 hp,236 km/h,6.5 sec,"$28,000",Petrol,5,300 Nm
+PEUGEOT,308 GT,I4,"1,598 cc",225 hp,250 km/h,6.0 sec,"$32,000",Petrol,5,300 Nm
+PEUGEOT,5008 GT,I4,"1,598 cc",180 hp,211 km/h,8.9 sec,"$38,000",Petrol,7,400 Nm
+RENAULT,MEGANE RS TROPHY,I4,"1,798 cc",300 hp,260 km/h,5.7 sec,"$42,000",Petrol,5,420 Nm
+RENAULT,ALPINE A110 S,I4,"1,798 cc",292 hp,260 km/h,4.4 sec,"$67,000",Petrol,2,320 Nm
+RENAULT,CLIO RS,I4,"1,798 cc",220 hp,235 km/h,6.6 sec,"$28,000",Petrol,5,280 Nm
+RENAULT,ZOE,ELECTRIC,52 kwh,135 hp,140 km/h,9.5 sec,"$35,000",Electric,5,245 Nm
+RENAULT,TWIZY,ELECTRIC,6.1 kwh,17 hp,80 km/h,N/A,"$10,000",Electric,2,57 Nm
+CITROEN,DS7 CROSSBACK,I4,"1,598 cc",300 hp,235 km/h,5.9 sec,"$45,000",Hybrid,5,520 Nm
+CITROEN,C5 X,I4,"1,598 cc",225 hp,233 km/h,7.9 sec,"$38,000",Hybrid,5,300 Nm
+CITROEN,C4,I4,"1,199 cc",155 hp,220 km/h,8.9 sec,"$27,000",Petrol,5,240 Nm
+CITROEN,C3 AIRCROSS,I4,"1,199 cc",130 hp,188 km/h,10.7 sec,"$22,000",Petrol,5,230 Nm
+CITROEN,AMI,ELECTRIC,5.5 kwh,8 hp,45 km/h,N/A,"$8,000",Electric,2,N/A
+VOLKSWAGEN,GOLF R,I4,"1,984 cc",315 hp,270 km/h,4.7 sec,"$44,090",Petrol,5,420 Nm
+VOLKSWAGEN,ID.4 GTX,ELECTRIC,77 kwh,295 hp,180 km/h,6.2 sec,"$50,295",Electric,5,460 Nm
+VOLKSWAGEN,ARTEON R,V6,"2,894 cc",315 hp,250 km/h,4.9 sec,"$46,000",Petrol,5,420 Nm
+VOLKSWAGEN,TIGUAN R,I4,"1,984 cc",315 hp,250 km/h,4.9 sec,"$48,000",Petrol,5,420 Nm
+VOLKSWAGEN,TOUAREG R,V6,"2,995 cc",456 hp,250 km/h,5.1 sec,"$85,000",Hybrid,5,700 Nm
+SKODA,OCTAVIA RS,I4,"1,984 cc",245 hp,250 km/h,6.7 sec,"$35,000",Petrol,5,370 Nm
+SKODA,KODIAQ RS,I4,"1,984 cc",245 hp,221 km/h,6.9 sec,"$45,000",Petrol,7,370 Nm
+SKODA,SUPERB,V6,"2,894 cc",280 hp,250 km/h,5.6 sec,"$42,000",Petrol,5,350 Nm
+SKODA,ENYAQ RS,ELECTRIC,77 kwh,299 hp,180 km/h,6.5 sec,"$55,000",Electric,5,460 Nm
+SKODA,KAMIQ MONTE CARLO,I4,"1,498 cc",150 hp,212 km/h,8.4 sec,"$28,000",Petrol,5,250 Nm
+SEAT,LEON CUPRA,I4,"1,984 cc",310 hp,250 km/h,4.8 sec,"$42,000",Petrol,5,400 Nm
+SEAT,ATECA FR,I4,"1,984 cc",190 hp,215 km/h,7.4 sec,"$35,000",Petrol,5,320 Nm
+SEAT,TARRACO FR,I4,"1,984 cc",245 hp,233 km/h,6.8 sec,"$42,000",Petrol,7,370 Nm
+SEAT,IBIZA FR,I4,"1,498 cc",150 hp,215 km/h,7.9 sec,"$22,000",Petrol,5,250 Nm
+SEAT,ARONA FR,I4,"1,498 cc",150 hp,205 km/h,8.2 sec,"$25,000",Petrol,5,250 Nm
+CUPRA,FORMENTOR VZ5,I5,"2,480 cc",385 hp,250 km/h,4.2 sec,"$60,000",Petrol,5,480 Nm
+CUPRA,LEON VZ,I4,"1,984 cc",310 hp,250 km/h,4.8 sec,"$45,000",Petrol,5,400 Nm
+CUPRA,BORN,ELECTRIC,77 kwh,231 hp,160 km/h,6.6 sec,"$42,000",Electric,5,310 Nm
+CUPRA,ATECA VZ,I4,"1,984 cc",300 hp,247 km/h,4.9 sec,"$48,000",Petrol,5,400 Nm
+CUPRA,TAVASCAN,ELECTRIC,77 kwh,340 hp,180 km/h,5.6 sec,"$55,000",Electric,5,545 Nm
+FIAT,500 ABARTH,I4,"1,368 cc",180 hp,225 km/h,6.7 sec,"$27,000",Petrol,4,250 Nm
+FIAT,124 SPIDER ABARTH,I4,"1,368 cc",164 hp,232 km/h,6.8 sec,"$28,490",Petrol,2,250 Nm
+FIAT,TIPO,I4,"1,368 cc",95 hp,183 km/h,12.2 sec,"$20,000",Petrol,5,127 Nm
+FIAT,PANDA,I4,"999 cc",70 hp,155 km/h,14.8 sec,"$15,000",Petrol,5,92 Nm
+FIAT,500X,I4,"1,368 cc",150 hp,200 km/h,9.5 sec,"$26,500",Petrol,5,270 Nm
+OPEL,INSIGNIA GSI,V6,"2,792 cc",260 hp,250 km/h,7.2 sec,"$42,000",Petrol,5,400 Nm
+OPEL,ASTRA OPC,I4,"1,998 cc",280 hp,250 km/h,6.0 sec,"$38,000",Petrol,5,400 Nm
+OPEL,CORSA-E,ELECTRIC,50 kwh,136 hp,150 km/h,8.1 sec,"$32,000",Electric,5,260 Nm
+OPEL,MOKKA-E,ELECTRIC,50 kwh,136 hp,150 km/h,9.2 sec,"$35,000",Electric,5,260 Nm
+OPEL,GRANDLAND X,I4,"1,598 cc",300 hp,235 km/h,6.1 sec,"$40,000",Hybrid,5,520 Nm
+DS,DS9,I4,"1,598 cc",360 hp,250 km/h,5.6 sec,"$55,000",Hybrid,5,520 Nm
+DS,DS7 CROSSBACK,I4,"1,598 cc",300 hp,240 km/h,5.9 sec,"$52,000",Hybrid,5,520 Nm
+DS,DS4,I4,"1,598 cc",225 hp,233 km/h,7.7 sec,"$40,000",Petrol,5,300 Nm
+DS,DS3 CROSSBACK,I4,"1,199 cc",155 hp,208 km/h,8.7 sec,"$30,000",Petrol,5,240 Nm
+DS,DS7 E-TENSE,ELECTRIC,77.4 kwh,360 hp,230 km/h,5.6 sec,"$60,000",Electric,5,520 Nm
+MINI,JOHN COOPER WORKS GP,I4,"1,998 cc",306 hp,265 km/h,5.2 sec,"$44,900",Petrol,4,450 Nm
+MINI,COOPER SE,ELECTRIC,32.6 kwh,184 hp,150 km/h,7.3 sec,"$29,900",Electric,4,270 Nm
+MINI,COUNTRYMAN JCW,I4,"1,998 cc",306 hp,250 km/h,5.1 sec,"$42,900",Petrol,5,450 Nm
+MINI,CLUBMAN JCW,I4,"1,998 cc",306 hp,250 km/h,4.9 sec,"$40,900",Petrol,5,450 Nm
+MINI,PACEMAN,I4,"1,598 cc",184 hp,228 km/h,7.5 sec,"$35,000",Petrol,4,240 Nm
+SMART,EQ FORTWO,ELECTRIC,17.6 kwh,82 hp,130 km/h,11.6 sec,"$23,900",Electric,2,160 Nm
+SMART,EQ FORFOUR,ELECTRIC,17.6 kwh,82 hp,130 km/h,12.7 sec,"$24,900",Electric,4,160 Nm
+SMART,BRABUS FORTWO,ELECTRIC,17.6 kwh,82 hp,130 km/h,10.9 sec,"$28,900",Electric,2,160 Nm
+SMART,#1 BRABUS,ELECTRIC,66 kwh,428 hp,180 km/h,3.9 sec,"$48,000",Electric,5,543 Nm
+SMART,#3 BRABUS,ELECTRIC,66 kwh,428 hp,180 km/h,3.9 sec,"$52,000",Electric,5,543 Nm
+ABARTH,695 TRIBUTO FERRARI,I4,"1,368 cc",180 hp,225 km/h,7.0 sec,"$44,400",Petrol,4,250 Nm
+ABARTH,595 COMPETIZIONE,I4,"1,368 cc",180 hp,225 km/h,6.7 sec,"$28,990",Petrol,4,250 Nm
+ABARTH,124 GT,I4,"1,368 cc",170 hp,232 km/h,6.8 sec,"$42,000",Petrol,2,250 Nm
+ABARTH,500E,ELECTRIC,42.2 kwh,155 hp,155 km/h,7.0 sec,"$38,000",Electric,4,235 Nm
+ABARTH,F595,I4,"1,368 cc",165 hp,218 km/h,7.3 sec,"$27,500",Petrol,4,230 Nm
+LANCIA,DELTA INTEGRALE,I4,"1,995 cc",215 hp,220 km/h,5.7 sec,"$50,000",Petrol,5,300 Nm
+LANCIA,STRATOS,V6,"2,418 cc",190 hp,230 km/h,6.8 sec,"$600,000",Petrol,2,226 Nm
+LANCIA,037 RALLY,I4,"1,995 cc",325 hp,225 km/h,6.2 sec,"$550,000",Petrol,2,304 Nm
+LANCIA,THEMA 8.32,V8,"2,927 cc",215 hp,240 km/h,6.8 sec,"$40,000",Petrol,5,260 Nm
+LANCIA,YPSILON,I4,"1,248 cc",95 hp,175 km/h,11.5 sec,"$18,000",Petrol,5,200 Nm
+POLESTAR,1,HYBRID,"2,000 cc",619 hp,250 km/h,4.2 sec,"$155,000",Hybrid,4,1000 Nm
+POLESTAR,2,ELECTRIC,78 kwh,476 hp,205 km/h,4.5 sec,"$49,900",Electric,5,680 Nm
+POLESTAR,3,ELECTRIC,111 kwh,517 hp,210 km/h,4.7 sec,"$83,900",Electric,5,840 Nm
+POLESTAR,4,ELECTRIC,102 kwh,544 hp,200 km/h,3.8 sec,"$56,300",Electric,5,686 Nm
+POLESTAR,5,ELECTRIC,103 kwh,872 hp,260 km/h,3.8 sec,"$170,000",Electric,4,900 Nm
+RIVIAN,R1T,ELECTRIC,135 kwh,835 hp,201 km/h,3.0 sec,"$73,000",Electric,5,1231 Nm
+RIVIAN,R1S,ELECTRIC,135 kwh,835 hp,201 km/h,3.0 sec,"$78,000",Electric,7,1231 Nm
+RIVIAN,R2,ELECTRIC,90 kwh,500 hp,180 km/h,4.5 sec,"$45,000",Electric,5,700 Nm
+RIVIAN,R3,ELECTRIC,70 kwh,400 hp,170 km/h,5.0 sec,"$37,000",Electric,5,550 Nm
+RIVIAN,R3X,ELECTRIC,70 kwh,400 hp,170 km/h,5.0 sec,"$40,000",Electric,5,550 Nm
+FISKER,OCEAN,ELECTRIC,113 kwh,564 hp,205 km/h,3.9 sec,"$68,999",Electric,5,737 Nm
+FISKER,PEAR,ELECTRIC,35 kwh,200 hp,145 km/h,7.0 sec,"$29,900",Electric,5,300 Nm
+FISKER,RONIN,ELECTRIC,120 kwh,1000 hp,260 km/h,2.0 sec,"$385,000",Electric,4,1400 Nm
+FISKER,ALASKA,ELECTRIC,106 kwh,450 hp,180 km/h,4.8 sec,"$45,400",Electric,5,650 Nm
+FISKER,KARMA,HYBRID,"2,000 cc",403 hp,200 km/h,5.9 sec,"$102,000",Hybrid,4,1330 Nm
+APTERA,LAUNCH EDITION,SOLAR/ELECTRIC,100 kwh,400 hp,175 km/h,3.5 sec,"$40,000",Electric,2,N/A
+APTERA,PARADIGM EDITION,SOLAR/ELECTRIC,60 kwh,200 hp,160 km/h,5.5 sec,"$30,000",Electric,2,N/A
+LORDSTOWN,ENDURANCE,ELECTRIC,109 kwh,600 hp,130 km/h,4.5 sec,"$52,500",Electric,5,N/A
+CANOO,LIFESTYLE VEHICLE,ELECTRIC,80 kwh,300 hp,200 km/h,6.0 sec,"$34,750",Electric,7,N/A
+CANOO,PICKUP TRUCK,ELECTRIC,80 kwh,600 hp,175 km/h,5.0 sec,"$33,000",Electric,5,N/A
+FARADAY,FF91,ELECTRIC,130 kwh,1050 hp,248 km/h,2.4 sec,"$309,000",Electric,4,N/A
+BYD,HAN,ELECTRIC,85.4 kwh,516 hp,180 km/h,3.9 sec,"$45,000",Electric,5,680 Nm
+BYD,SEAL,ELECTRIC,82.5 kwh,523 hp,180 km/h,3.8 sec,"$35,000",Electric,5,670 Nm
+BYD,DOLPHIN,ELECTRIC,60.4 kwh,201 hp,160 km/h,7.0 sec,"$28,000",Electric,5,310 Nm
+BYD,ATTO 3,ELECTRIC,60.4 kwh,201 hp,160 km/h,7.3 sec,"$38,000",Electric,5,310 Nm
+BYD,TANG,ELECTRIC,108.8 kwh,517 hp,190 km/h,4.6 sec,"$70,000",Electric,7,680 Nm
+NIO,ET7,ELECTRIC,100 kwh,644 hp,200 km/h,3.8 sec,"$69,000",Electric,5,850 Nm
+NIO,ES8,ELECTRIC,100 kwh,536 hp,200 km/h,4.5 sec,"$65,000",Electric,7,725 Nm
+NIO,EP9,ELECTRIC,777 kwh,1341 hp,313 km/h,2.7 sec,"$1,480,000",Electric,2,1480 Nm
+NIO,ET5,ELECTRIC,75 kwh,480 hp,200 km/h,4.3 sec,"$48,000",Electric,5,700 Nm
+NIO,ES6,ELECTRIC,100 kwh,536 hp,200 km/h,4.7 sec,"$55,000",Electric,5,725 Nm
+XPENG,P7,ELECTRIC,80.9 kwh,430 hp,200 km/h,4.3 sec,"$37,000",Electric,5,655 Nm
+XPENG,G9,ELECTRIC,98 kwh,551 hp,200 km/h,3.9 sec,"$52,000",Electric,5,717 Nm
+XPENG,G6,ELECTRIC,87.5 kwh,479 hp,200 km/h,3.9 sec,"$42,000",Electric,5,660 Nm
+XPENG,P5,ELECTRIC,66 kwh,211 hp,170 km/h,7.5 sec,"$28,000",Electric,5,310 Nm
+XPENG,X9,ELECTRIC,101.5 kwh,370 hp,200 km/h,6.8 sec,"$50,000",Electric,7,640 Nm
+ZEEKR,001,ELECTRIC,100 kwh,536 hp,200 km/h,3.8 sec,"$45,000",Electric,5,768 Nm
+ZEEKR,009,ELECTRIC,140 kwh,536 hp,190 km/h,4.5 sec,"$75,000",Electric,6,686 Nm
+ZEEKR,X,ELECTRIC,69 kwh,422 hp,180 km/h,5.8 sec,"$35,000",Electric,5,543 Nm
+ZEEKR,007,ELECTRIC,100 kwh,645 hp,210 km/h,2.84 sec,"$48,000",Electric,5,710 Nm
+ZEEKR,MIX,ELECTRIC,76 kwh,422 hp,180 km/h,5.5 sec,"$42,000",Electric,6,440 Nm
+LYNK & CO,01,HYBRID,"1,477 cc",261 hp,210 km/h,7.9 sec,"$39,000",Hybrid,5,350 Nm
+LYNK & CO,02,I4,"1,477 cc",190 hp,205 km/h,7.8 sec,"$28,000",Petrol,5,290 Nm
+LYNK & CO,03+,I4,"1,987 cc",265 hp,230 km/h,5.9 sec,"$35,000",Petrol,5,380 Nm
+LYNK & CO,05,HYBRID,"1,477 cc",261 hp,210 km/h,7.5 sec,"$42,000",Hybrid,5,350 Nm
+LYNK & CO,09,HYBRID,"1,987 cc",261 hp,200 km/h,7.9 sec,"$58,000",Hybrid,6,350 Nm
+GEELY,EMGRAND,I4,"1,498 cc",114 hp,180 km/h,11.9 sec,"$12,000",Petrol,5,147 Nm
+GEELY,COOLRAY,I4,"1,477 cc",177 hp,195 km/h,7.9 sec,"$18,000",Petrol,5,255 Nm
+GEELY,AZKARRA,I4,"1,477 cc",188 hp,195 km/h,7.8 sec,"$25,000",Petrol,5,300 Nm
+GEELY,OKAVANGO,I4,"1,477 cc",188 hp,190 km/h,8.5 sec,"$28,000",Petrol,7,300 Nm
+GEELY,GEOMETRY C,ELECTRIC,70 kwh,201 hp,150 km/h,7.0 sec,"$28,000",Electric,5,310 Nm
+MG,CYBERSTER,ELECTRIC,77 kwh,536 hp,200 km/h,3.2 sec,"$60,000",Electric,2,725 Nm
+MG,HS,I4,"1,998 cc",231 hp,210 km/h,8.0 sec,"$25,000",Petrol,5,360 Nm
+MG,ZS EV,ELECTRIC,72.6 kwh,177 hp,175 km/h,8.2 sec,"$30,000",Electric,5,280 Nm
+MG,4,ELECTRIC,77 kwh,435 hp,200 km/h,3.8 sec,"$35,000",Electric,5,600 Nm
+MG,5 EV,ELECTRIC,61.1 kwh,156 hp,185 km/h,8.3 sec,"$30,000",Electric,5,280 Nm
+GREAT WALL,TANK 500,V6,"2,999 cc",349 hp,180 km/h,7.0 sec,"$55,000",Hybrid,7,500 Nm
+GREAT WALL,TANK 300,I4,"1,996 cc",220 hp,175 km/h,8.5 sec,"$32,000",Petrol,5,387 Nm
+GREAT WALL,ORA CAT,ELECTRIC,63 kwh,171 hp,160 km/h,8.5 sec,"$28,000",Electric,5,250 Nm
+GREAT WALL,HAVAL H6,I4,"1,996 cc",201 hp,195 km/h,8.0 sec,"$25,000",Petrol,5,320 Nm
+GREAT WALL,POER,I4,"1,996 cc",163 hp,160 km/h,10.0 sec,"$28,000",Diesel,5,400 Nm
+CHANGAN,UNI-K,I4,"1,996 cc",233 hp,200 km/h,7.5 sec,"$25,000",Petrol,5,360 Nm
+CHANGAN,CS75 PLUS,I4,"1,498 cc",180 hp,195 km/h,8.5 sec,"$18,000",Petrol,5,300 Nm
+CHANGAN,EADO,I4,"1,498 cc",158 hp,190 km/h,9.5 sec,"$12,000",Petrol,5,225 Nm
+CHANGAN,ALSVIN,I4,"1,498 cc",107 hp,175 km/h,12.0 sec,"$10,000",Petrol,5,145 Nm
+CHANGAN,UNI-V,I4,"1,498 cc",188 hp,210 km/h,7.5 sec,"$18,000",Petrol,5,300 Nm
+GAC,AION S,ELECTRIC,58.8 kwh,184 hp,156 km/h,7.9 sec,"$25,000",Electric,5,300 Nm
+GAC,AION LX,ELECTRIC,144.4 kwh,300 hp,170 km/h,3.9 sec,"$50,000",Electric,5,700 Nm
+GAC,AION V,ELECTRIC,73.3 kwh,184 hp,165 km/h,7.8 sec,"$28,000",Electric,5,350 Nm
+GAC,TRUMPCHI GS8,I4,"1,996 cc",252 hp,195 km/h,8.2 sec,"$35,000",Petrol,7,400 Nm
+GAC,EMKOO,HYBRID,"1,500 cc",177 hp,185 km/h,8.5 sec,"$22,000",Hybrid,5,270 Nm
+SAIC,ROEWE RX5,I4,"1,498 cc",169 hp,195 km/h,9.0 sec,"$18,000",Petrol,5,250 Nm
+SAIC,MAXUS D90,I4,"1,996 cc",224 hp,180 km/h,9.5 sec,"$32,000",Petrol,7,360 Nm
+SAIC,IM L7,ELECTRIC,93 kwh,400 hp,200 km/h,4.5 sec,"$45,000",Electric,5,700 Nm
+SAIC,RISING AUTO R7,ELECTRIC,90 kwh,536 hp,200 km/h,3.8 sec,"$40,000",Electric,5,700 Nm
+SAIC,ROEWE MARVEL R,ELECTRIC,69.9 kwh,288 hp,180 km/h,4.8 sec,"$35,000",Electric,5,665 Nm
+TATA,HARRIER,I4,"1,956 cc",170 hp,185 km/h,9.9 sec,"$25,000",Diesel,5,350 Nm
+TATA,SAFARI,I4,"1,956 cc",170 hp,180 km/h,10.5 sec,"$28,000",Diesel,7,350 Nm
+TATA,NEXON EV,ELECTRIC,40.5 kwh,143 hp,140 km/h,9.4 sec,"$18,000",Electric,5,245 Nm
+TATA,TIAGO EV,ELECTRIC,24 kwh,74 hp,120 km/h,11.2 sec,"$12,000",Electric,5,114 Nm
+TATA,PUNCH,I4,"1,199 cc",86 hp,155 km/h,12.5 sec,"$8,000",Petrol,5,113 Nm
+VINFAST,VF9,ELECTRIC,123 kwh,402 hp,200 km/h,6.5 sec,"$83,000",Electric,7,620 Nm
+VINFAST,VF8,ELECTRIC,87.7 kwh,402 hp,200 km/h,5.5 sec,"$46,000",Electric,5,620 Nm
+VINFAST,VF6,ELECTRIC,59.6 kwh,201 hp,175 km/h,6.8 sec,"$35,000",Electric,5,310 Nm
+VINFAST,VF7,ELECTRIC,75.3 kwh,349 hp,180 km/h,5.5 sec,"$40,000",Electric,5,500 Nm
+VINFAST,VF5,ELECTRIC,37.2 kwh,134 hp,155 km/h,9.0 sec,"$22,000",Electric,5,110 Nm
+PROTON,X70,I4,"1,477 cc",177 hp,195 km/h,8.0 sec,"$22,000",Petrol,5,255 Nm
+PROTON,X50,I4,"1,477 cc",177 hp,195 km/h,7.9 sec,"$18,000",Petrol,5,255 Nm
+PROTON,SAGA,I4,"1,332 cc",95 hp,175 km/h,12.0 sec,"$10,000",Petrol,5,120 Nm
+PROTON,PERSONA,I4,"1,598 cc",110 hp,180 km/h,11.5 sec,"$12,000",Petrol,5,150 Nm
+PROTON,IRIZ,I4,"1,598 cc",110 hp,175 km/h,11.8 sec,"$11,000",Petrol,5,150 Nm
+PERODUA,MYVI,I4,"1,495 cc",103 hp,175 km/h,12.0 sec,"$12,000",Petrol,5,137 Nm
+PERODUA,ATIVA,I4,"999 cc",98 hp,170 km/h,11.5 sec,"$14,000",Petrol,5,140 Nm
+PERODUA,AXIA,I4,"998 cc",68 hp,155 km/h,15.0 sec,"$8,000",Petrol,5,91 Nm
+PERODUA,ARUZ,I4,"1,495 cc",103 hp,170 km/h,13.0 sec,"$17,000",Petrol,7,137 Nm
+PERODUA,ALZA,I4,"1,495 cc",106 hp,175 km/h,12.5 sec,"$15,000",Petrol,7,140 Nm
+DAIHATSU,ROCKY,I4,"996 cc",98 hp,170 km/h,11.0 sec,"$15,000",Petrol,5,140 Nm
+DAIHATSU,TERIOS,I4,"1,495 cc",104 hp,165 km/h,12.5 sec,"$18,000",Petrol,7,137 Nm
+DAIHATSU,TAFT,I4,"658 cc",64 hp,130 km/h,N/A,"$14,000",Petrol,4,100 Nm
+DAIHATSU,MOVE,I4,"658 cc",52 hp,125 km/h,N/A,"$11,000",Petrol,4,60 Nm
+DAIHATSU,TANTO,I4,"658 cc",52 hp,125 km/h,N/A,"$13,000",Petrol,4,60 Nm
+SUZUKI,JIMNY,I4,"1,462 cc",102 hp,145 km/h,13.0 sec,"$23,000",Petrol,4,130 Nm
+SUZUKI,SWIFT SPORT,I4,"1,373 cc",140 hp,210 km/h,8.1 sec,"$22,000",Petrol,5,230 Nm
+SUZUKI,VITARA,I4,"1,373 cc",140 hp,200 km/h,9.5 sec,"$25,000",Petrol,5,220 Nm
+SUZUKI,S-CROSS,I4,"1,462 cc",129 hp,190 km/h,10.2 sec,"$24,000",Petrol,5,235 Nm
+SUZUKI,BALENO,I4,"1,197 cc",90 hp,170 km/h,12.0 sec,"$15,000",Petrol,5,113 Nm
+MITSUBISHI,OUTLANDER PHEV,I4,"2,360 cc",221 hp,170 km/h,7.9 sec,"$39,845",Hybrid,7,332 Nm
+MITSUBISHI,ECLIPSE CROSS,I4,"1,499 cc",163 hp,200 km/h,9.8 sec,"$27,000",Petrol,5,250 Nm
+MITSUBISHI,TRITON,I4,"2,442 cc",181 hp,175 km/h,10.0 sec,"$28,000",Diesel,5,430 Nm
+MITSUBISHI,PAJERO SPORT,I4,"2,442 cc",181 hp,180 km/h,10.5 sec,"$35,000",Diesel,7,430 Nm
+MITSUBISHI,XPANDER,I4,"1,499 cc",105 hp,170 km/h,12.0 sec,"$20,000",Petrol,7,141 Nm
+ISUZU,D-MAX,I4,"2,999 cc",190 hp,175 km/h,10.0 sec,"$32,000",Diesel,5,450 Nm
+ISUZU,MU-X,I4,"2,999 cc",190 hp,180 km/h,10.5 sec,"$42,000",Diesel,7,450 Nm
+SSANGYONG,REXTON,I4,"2,157 cc",202 hp,195 km/h,9.3 sec,"$42,000",Diesel,7,441 Nm
+SSANGYONG,KORANDO,I4,"1,498 cc",163 hp,195 km/h,9.5 sec,"$28,000",Petrol,5,280 Nm
+SSANGYONG,TIVOLI,I4,"1,498 cc",163 hp,190 km/h,9.8 sec,"$22,000",Petrol,5,280 Nm
+SSANGYONG,MUSSO,I4,"2,157 cc",181 hp,175 km/h,10.0 sec,"$35,000",Diesel,5,420 Nm
+SSANGYONG,TORRES,I4,"1,498 cc",170 hp,185 km/h,9.5 sec,"$32,000",Petrol,5,260 Nm

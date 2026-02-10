@@ -1,0 +1,13 @@
+{
+  "name": "my-project",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "serve -l 3000 .",
+    "build": "echo 'Static site, no build needed'",
+    "start": "serve -l 3000 ."
+  },
+  "dependencies": {
+    "serve": "^14.2.0"
+  }
+}
